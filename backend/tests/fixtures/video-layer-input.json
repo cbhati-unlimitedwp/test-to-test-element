@@ -1,0 +1,40 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "contractVersion": "2.0",
+  "selection": [
+    {
+      "id": "vid-layer-1",
+      "name": "Promo video",
+      "type": "rectangle",
+      "role": "video",
+      "figmaType": "RECTANGLE",
+      "layout": "none",
+      "bounds": { "x": 0, "y": 0, "width": 640, "height": 360 },
+      "styles": { "width": 640, "height": 360 },
+      "video": {
+        "videoHash": "fixture-hash-001",
+        "scaleMode": "FILL",
+        "poster": {
+          "format": "png",
+          "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+        }
+      },
+      "semantic": {
+        "role": "video",
+        "confidence": 0.9,
+        "hasVideoFill": true,
+        "hasImageFill": false,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "inferredFrom": ["fixture"]
+      },
+      "raw": {
+        "paint": {
+          "fills": [{ "type": "VIDEO", "visible": true, "scaleMode": "FILL", "videoHash": "fixture-hash-001" }]
+        }
+      },
+      "children": []
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

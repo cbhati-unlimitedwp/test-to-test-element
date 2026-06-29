@@ -1,0 +1,17 @@
+{
+  "name": "figma-elementor",
+  "private": true,
+  "workspaces": [
+    "figma-plugin",
+    "backend"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "build:plugin": "npm --workspace figma-plugin run build",
+    "start:backend": "npm --workspace backend start",
+    "test": "npm --workspace backend test",
+    "acceptance-preflight": "npm --workspace backend run acceptance-preflight",
+    "run-real-slug": "npm --workspace backend run run-real-slug",
+    "list-acceptance-status": "npm --workspace backend run list-acceptance-status"
+  }
+}

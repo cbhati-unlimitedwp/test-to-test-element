@@ -1,0 +1,81 @@
+{
+  "exportedAt": "2026-04-28T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "root-2",
+      "name": "Hero Block",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 600 },
+      "styles": {
+        "width": 1200,
+        "height": 600,
+        "padding": { "top": 40, "right": 40, "bottom": 40, "left": 40 },
+        "itemSpacing": 24,
+        "backgroundColor": "#ffffffff",
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "semantic": {
+        "confidence": 0.92,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "text-2",
+          "name": "Hero Title",
+          "type": "heading",
+          "role": "heading",
+          "text": "Build faster websites",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 40, "width": 640, "height": 80 },
+          "styles": {
+            "fontSize": 56,
+            "fontWeight": 700,
+            "textAlign": "LEFT",
+            "textColor": "#111111ff"
+          },
+          "semantic": {
+            "confidence": 0.94,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "text-3",
+          "name": "Hero Description",
+          "type": "text",
+          "role": "text",
+          "text": "Turn Figma designs into Elementor pages quickly.",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 140, "width": 720, "height": 60 },
+          "styles": {
+            "fontSize": 20,
+            "fontWeight": 400,
+            "textAlign": "LEFT",
+            "textColor": "#333333ff"
+          },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": {
+    "enabled": false,
+    "pageTitle": "Fixture"
+  }
+}

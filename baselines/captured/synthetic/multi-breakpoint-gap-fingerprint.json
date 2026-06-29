@@ -1,0 +1,33 @@
+{
+  "sourceItemCount": 2,
+  "documentNodeCount": 4,
+  "documentMaxDepth": 3,
+  "responsiveMode": "multi_frame_v1",
+  "rootPatternKind": "generic",
+  "rootRecipe": "[object Object]",
+  "supportedV1": true,
+  "widgetTypes": {
+    "heading": 2
+  },
+  "containerCount": 2,
+  "hideMobileCount": 0,
+  "hideDesktopCount": 0,
+  "flexDirectionMobileColumnCount": 1,
+  "warningCount": 3,
+  "plannerMode": "hybrid",
+  "planSectionCount": 1,
+  "planEditableCount": 4,
+  "planHybridCount": 0,
+  "planPngFallbackCount": 0,
+  "planManualReviewCount": 0,
+  "mergedGapOverrideCount": 1,
+  "mergedFlexDirectionOverrideCount": 1,
+  "mergedWidthOverrideCount": 2,
+  "mergedHideOverrideCount": 0,
+  "alternateOnlyInjectedCount": 0,
+  "confidenceBandCounts": {
+    "high": 4,
+    "medium": 2,
+    "low": 0
+  }
+}

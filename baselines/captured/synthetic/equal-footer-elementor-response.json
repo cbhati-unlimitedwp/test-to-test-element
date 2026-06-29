@@ -1,0 +1,2579 @@
+{
+  "source": {
+    "exportedAt": "2026-05-11T00:00:00.000Z",
+    "itemCount": 1,
+    "contractVersion": "1.0",
+    "exportProfile": "full",
+    "hasFigmaScreenshot": false,
+    "capabilities": [],
+    "assetStrategy": "upload",
+    "tokenStrategy": "global"
+  },
+  "elementorDocument": {
+    "title": "Fixture",
+    "type": "page",
+    "version": "0.4",
+    "page_settings": [],
+    "content": [
+      {
+        "id": "2662af1da55f1a80",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "content_width": "boxed",
+          "flex_direction": "row",
+          "justify_content": "space-between",
+          "align_items": "stretch",
+          "gap": "24",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "background_background": "",
+          "background_color": "",
+          "width": {
+            "unit": "px",
+            "size": 920,
+            "sizes": []
+          },
+          "min_height": 320,
+          "flex_wrap": "wrap",
+          "flex_direction_tablet": "column",
+          "flex_direction_mobile": "column",
+          "css_classes": "fe-widget-container fe-widget-mode-free_composite"
+        },
+        "elements": [
+          {
+            "id": "584b11c1f3cdf9e6",
+            "elType": "container",
+            "isInner": true,
+            "settings": {
+              "content_width": "boxed",
+              "flex_direction": "column",
+              "justify_content": "flex-start",
+              "align_items": "flex-start",
+              "gap": "0",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "background_background": "",
+              "background_color": "",
+              "width": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              },
+              "min_height": 280,
+              "css_classes": "fe-widget-container fe-widget-mode-free_composite",
+              "_flex_size": "custom",
+              "_inline_size": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "509f37a82fe84ded",
+            "elType": "container",
+            "isInner": true,
+            "settings": {
+              "content_width": "boxed",
+              "flex_direction": "column",
+              "justify_content": "flex-start",
+              "align_items": "flex-start",
+              "gap": "0",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "background_background": "",
+              "background_color": "",
+              "width": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              },
+              "min_height": 95,
+              "css_classes": "fe-widget-container fe-widget-mode-free_composite",
+              "_flex_size": "custom",
+              "_inline_size": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "77b31e32513858b5",
+            "elType": "container",
+            "isInner": true,
+            "settings": {
+              "content_width": "boxed",
+              "flex_direction": "column",
+              "justify_content": "flex-start",
+              "align_items": "flex-start",
+              "gap": "0",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "background_background": "",
+              "background_color": "",
+              "width": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              },
+              "min_height": 200,
+              "css_classes": "fe-widget-container fe-widget-mode-free_composite",
+              "_flex_size": "custom",
+              "_inline_size": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "979184800d95f24f",
+            "elType": "container",
+            "isInner": true,
+            "settings": {
+              "content_width": "boxed",
+              "flex_direction": "column",
+              "justify_content": "flex-start",
+              "align_items": "flex-start",
+              "gap": "0",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "background_background": "",
+              "background_color": "",
+              "width": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              },
+              "min_height": 140,
+              "css_classes": "fe-widget-container fe-widget-mode-free_composite",
+              "_flex_size": "custom",
+              "_inline_size": {
+                "unit": "%",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "figmaImport": {
+      "irVersion": "1.0",
+      "confidence": {
+        "bandCounts": {
+          "high": 5,
+          "medium": 4,
+          "low": 0
+        },
+        "needsManualCount": 0,
+        "lowConfidenceRootCount": 0,
+        "lowConfidenceRoots": [],
+        "rasterSliceCandidateCount": 0,
+        "rasterSliceCandidateRootCount": 0
+      },
+      "designTokens": {
+        "version": "1.0",
+        "source": "derived",
+        "colorCount": 0,
+        "typographyCount": 0,
+        "colors": [],
+        "typography": []
+      },
+      "conversionPlan": {
+        "version": "1.0",
+        "mode": "hybrid",
+        "pageType": "single_section",
+        "summary": {
+          "editableCount": 5,
+          "svgFallbackCount": 0,
+          "pngFallbackCount": 0,
+          "hybridCount": 0,
+          "manualReviewCount": 4
+        },
+        "sectionCount": 9,
+        "strategies": [
+          {
+            "sourceNodeId": "golden-footer-row",
+            "strategy": "editable_elementor",
+            "confidence": 0.94,
+            "sectionType": "equal_columns_row"
+          },
+          {
+            "sourceNodeId": "golden-footer-row-col-1",
+            "strategy": "manual_review",
+            "confidence": 0.68,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "gf-col1",
+            "strategy": "editable_elementor",
+            "confidence": 0.76,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "golden-footer-row-col-2",
+            "strategy": "manual_review",
+            "confidence": 0.68,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "gf-col2",
+            "strategy": "editable_elementor",
+            "confidence": 0.76,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "golden-footer-row-col-3",
+            "strategy": "manual_review",
+            "confidence": 0.68,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "gf-col3",
+            "strategy": "editable_elementor",
+            "confidence": 0.76,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "golden-footer-row-col-4",
+            "strategy": "manual_review",
+            "confidence": 0.68,
+            "sectionType": "stack"
+          },
+          {
+            "sourceNodeId": "gf-col4",
+            "strategy": "editable_elementor",
+            "confidence": 0.76,
+            "sectionType": "stack"
+          }
+        ],
+        "warningCount": 0
+      },
+      "plannerMode": "hybrid"
+    }
+  },
+  "resolvedSelection": [
+    {
+      "id": "golden-footer-row",
+      "name": "Footer",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 920,
+        "height": 320
+      },
+      "styles": {
+        "width": 920,
+        "height": 320,
+        "itemSpacing": 24
+      },
+      "raw": {
+        "layout": {
+          "layoutWrap": "NO_WRAP"
+        }
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": [
+          "fixture",
+          "backend-column-groups"
+        ],
+        "role": "section"
+      },
+      "children": [
+        {
+          "id": "golden-footer-row-col-1",
+          "name": "Footer Column 1",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 200,
+            "height": 280
+          },
+          "styles": {},
+          "semantic": {
+            "role": "section",
+            "confidence": 0.84,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "backend-column-groups"
+            ]
+          },
+          "children": [
+            {
+              "id": "gf-col1",
+              "name": "Col1",
+              "type": "section",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 200,
+                "height": 280
+              },
+              "styles": {
+                "width": 200,
+                "height": 280
+              },
+              "raw": {
+                "layout": {
+                  "layoutPositioning": "AUTO"
+                }
+              },
+              "semantic": {
+                "confidence": 0.9,
+                "isBackgroundImage": false,
+                "isDecorative": false,
+                "hasImageFill": false,
+                "inferredFrom": [
+                  "fixture",
+                  "backend-score-reconcile"
+                ],
+                "role": "section"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "golden-footer-row-col-2",
+          "name": "Footer Column 2",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 216,
+            "y": 0,
+            "width": 200,
+            "height": 95
+          },
+          "styles": {},
+          "semantic": {
+            "role": "section",
+            "confidence": 0.84,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "backend-column-groups"
+            ]
+          },
+          "children": [
+            {
+              "id": "gf-col2",
+              "name": "Col2",
+              "type": "section",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": {
+                "x": 216,
+                "y": 0,
+                "width": 200,
+                "height": 95
+              },
+              "styles": {
+                "width": 200,
+                "height": 95
+              },
+              "raw": {
+                "layout": {
+                  "layoutPositioning": "AUTO"
+                }
+              },
+              "semantic": {
+                "confidence": 0.9,
+                "isBackgroundImage": false,
+                "isDecorative": false,
+                "hasImageFill": false,
+                "inferredFrom": [
+                  "fixture",
+                  "backend-score-reconcile"
+                ],
+                "role": "section"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "golden-footer-row-col-3",
+          "name": "Footer Column 3",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 432,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          },
+          "styles": {},
+          "semantic": {
+            "role": "section",
+            "confidence": 0.84,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "backend-column-groups"
+            ]
+          },
+          "children": [
+            {
+              "id": "gf-col3",
+              "name": "Col3",
+              "type": "section",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": {
+                "x": 432,
+                "y": 0,
+                "width": 200,
+                "height": 200
+              },
+              "styles": {
+                "width": 200,
+                "height": 200
+              },
+              "raw": {
+                "layout": {
+                  "layoutPositioning": "AUTO"
+                }
+              },
+              "semantic": {
+                "confidence": 0.9,
+                "isBackgroundImage": false,
+                "isDecorative": false,
+                "hasImageFill": false,
+                "inferredFrom": [
+                  "fixture",
+                  "backend-score-reconcile"
+                ],
+                "role": "section"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "golden-footer-row-col-4",
+          "name": "Footer Column 4",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 648,
+            "y": 0,
+            "width": 200,
+            "height": 140
+          },
+          "styles": {},
+          "semantic": {
+            "role": "section",
+            "confidence": 0.84,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "backend-column-groups"
+            ]
+          },
+          "children": [
+            {
+              "id": "gf-col4",
+              "name": "Col4",
+              "type": "section",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": {
+                "x": 648,
+                "y": 0,
+                "width": 200,
+                "height": 140
+              },
+              "styles": {
+                "width": 200,
+                "height": 140
+              },
+              "raw": {
+                "layout": {
+                  "layoutPositioning": "AUTO"
+                }
+              },
+              "semantic": {
+                "confidence": 0.9,
+                "isBackgroundImage": false,
+                "isDecorative": false,
+                "hasImageFill": false,
+                "inferredFrom": [
+                  "fixture",
+                  "backend-score-reconcile"
+                ],
+                "role": "section"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mediaUploadSelection": [
+    {
+      "id": "golden-footer-row",
+      "name": "Footer",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 920,
+        "height": 320
+      },
+      "styles": {
+        "width": 920,
+        "height": 320,
+        "itemSpacing": 24
+      },
+      "raw": {
+        "layout": {
+          "layoutWrap": "NO_WRAP"
+        }
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": [
+          "fixture"
+        ]
+      },
+      "children": [
+        {
+          "id": "gf-col1",
+          "name": "Col1",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 200,
+            "height": 280
+          },
+          "styles": {
+            "width": 200,
+            "height": 280
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "AUTO"
+            }
+          },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col2",
+          "name": "Col2",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 216,
+            "y": 0,
+            "width": 200,
+            "height": 95
+          },
+          "styles": {
+            "width": 200,
+            "height": 95
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "AUTO"
+            }
+          },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col3",
+          "name": "Col3",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 432,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          },
+          "styles": {
+            "width": 200,
+            "height": 200
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "AUTO"
+            }
+          },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col4",
+          "name": "Col4",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 648,
+            "y": 0,
+            "width": 200,
+            "height": 140
+          },
+          "styles": {
+            "width": 200,
+            "height": 140
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "AUTO"
+            }
+          },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "payloadValidation": {
+      "nodeCount": 5,
+      "maxDepth": 2,
+      "warnings": []
+    },
+    "reconstruction": {
+      "semanticReconciliations": 4,
+      "layoutInferences": 0,
+      "constraintLayoutInferences": 0,
+      "heroSplitNormalizations": 0,
+      "reorderedChildren": 0,
+      "sectionBandGroups": 0,
+      "columnGroups": 4,
+      "invisibleNodesSkipped": 0
+    },
+    "richText": {
+      "truncatedNodeCount": 0,
+      "truncatedNodes": []
+    },
+    "capabilities": {
+      "provided": [],
+      "exportProfile": "custom",
+      "reducedFidelityAreas": [
+        "paint-effects",
+        "rich-text-runs"
+      ],
+      "recommendedCapabilities": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "missingPreferred": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "contractVersion": "1.0",
+      "supportsContractVersions": [
+        "1.0",
+        "2.0"
+      ],
+      "upgradeHints": [
+        "Use contractVersion 2.0 to enable capability-based high-fidelity conversion.",
+        "Enable asset-registry-v1 to reduce payload duplication and improve media handling.",
+        "Enable raw-paint-effects-v1 to improve gradient/effect fidelity diagnostics.",
+        "Enable raw-text-runs to preserve advanced text styling and list structure."
+      ]
+    },
+    "dataIntegrity": {
+      "totalNodes": 9,
+      "textMissingRuns": 0,
+      "anyPaintPresent": false,
+      "designTokensCapabilityDeclared": false,
+      "textRunsCapabilityMismatch": false,
+      "paintCapabilityMismatch": false
+    },
+    "ir": {
+      "irVersion": "1.0",
+      "roots": [
+        {
+          "id": "golden-footer-row",
+          "kind": "row",
+          "pattern": {
+            "kind": "equal_columns_row",
+            "repeatedCount": 4
+          },
+          "recipe": {
+            "id": "footer_equal_columns"
+          },
+          "supportedV1": [
+            "footer_columns"
+          ],
+          "confidence": {
+            "score": 0.94,
+            "band": "high"
+          },
+          "source": {
+            "figmaType": null,
+            "type": "section",
+            "role": "section",
+            "semanticRole": "section",
+            "componentGuess": "section"
+          },
+          "layout": {
+            "mode": "flex",
+            "flexDirection": "row",
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "width": 920,
+              "height": 320
+            },
+            "zIndex": null
+          },
+          "children": [
+            {
+              "id": "golden-footer-row-col-1",
+              "kind": "stack",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.68,
+                "band": "medium",
+                "flags": [
+                  "unsupported_pattern"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "section",
+                "role": "section",
+                "semanticRole": "section",
+                "componentGuess": "section"
+              },
+              "layout": {
+                "mode": "flex",
+                "flexDirection": "column",
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 200,
+                  "height": 280
+                },
+                "zIndex": null
+              },
+              "children": [
+                {
+                  "id": "gf-col1",
+                  "kind": "stack",
+                  "pattern": {
+                    "kind": "generic"
+                  },
+                  "recipe": {
+                    "id": "flex_default"
+                  },
+                  "supportedV1": [],
+                  "confidence": {
+                    "score": 0.76,
+                    "band": "high"
+                  },
+                  "source": {
+                    "figmaType": null,
+                    "type": "section",
+                    "role": "section",
+                    "semanticRole": "section",
+                    "componentGuess": "section"
+                  },
+                  "layout": {
+                    "mode": "flex",
+                    "flexDirection": "column",
+                    "bounds": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 200,
+                      "height": 280
+                    },
+                    "zIndex": null
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "golden-footer-row-col-2",
+              "kind": "stack",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.68,
+                "band": "medium",
+                "flags": [
+                  "unsupported_pattern"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "section",
+                "role": "section",
+                "semanticRole": "section",
+                "componentGuess": "section"
+              },
+              "layout": {
+                "mode": "flex",
+                "flexDirection": "column",
+                "bounds": {
+                  "x": 216,
+                  "y": 0,
+                  "width": 200,
+                  "height": 95
+                },
+                "zIndex": null
+              },
+              "children": [
+                {
+                  "id": "gf-col2",
+                  "kind": "stack",
+                  "pattern": {
+                    "kind": "generic"
+                  },
+                  "recipe": {
+                    "id": "flex_default"
+                  },
+                  "supportedV1": [],
+                  "confidence": {
+                    "score": 0.76,
+                    "band": "high"
+                  },
+                  "source": {
+                    "figmaType": null,
+                    "type": "section",
+                    "role": "section",
+                    "semanticRole": "section",
+                    "componentGuess": "section"
+                  },
+                  "layout": {
+                    "mode": "flex",
+                    "flexDirection": "column",
+                    "bounds": {
+                      "x": 216,
+                      "y": 0,
+                      "width": 200,
+                      "height": 95
+                    },
+                    "zIndex": null
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "golden-footer-row-col-3",
+              "kind": "stack",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.68,
+                "band": "medium",
+                "flags": [
+                  "unsupported_pattern"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "section",
+                "role": "section",
+                "semanticRole": "section",
+                "componentGuess": "section"
+              },
+              "layout": {
+                "mode": "flex",
+                "flexDirection": "column",
+                "bounds": {
+                  "x": 432,
+                  "y": 0,
+                  "width": 200,
+                  "height": 200
+                },
+                "zIndex": null
+              },
+              "children": [
+                {
+                  "id": "gf-col3",
+                  "kind": "stack",
+                  "pattern": {
+                    "kind": "generic"
+                  },
+                  "recipe": {
+                    "id": "flex_default"
+                  },
+                  "supportedV1": [],
+                  "confidence": {
+                    "score": 0.76,
+                    "band": "high"
+                  },
+                  "source": {
+                    "figmaType": null,
+                    "type": "section",
+                    "role": "section",
+                    "semanticRole": "section",
+                    "componentGuess": "section"
+                  },
+                  "layout": {
+                    "mode": "flex",
+                    "flexDirection": "column",
+                    "bounds": {
+                      "x": 432,
+                      "y": 0,
+                      "width": 200,
+                      "height": 200
+                    },
+                    "zIndex": null
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "golden-footer-row-col-4",
+              "kind": "stack",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.68,
+                "band": "medium",
+                "flags": [
+                  "unsupported_pattern"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "section",
+                "role": "section",
+                "semanticRole": "section",
+                "componentGuess": "section"
+              },
+              "layout": {
+                "mode": "flex",
+                "flexDirection": "column",
+                "bounds": {
+                  "x": 648,
+                  "y": 0,
+                  "width": 200,
+                  "height": 140
+                },
+                "zIndex": null
+              },
+              "children": [
+                {
+                  "id": "gf-col4",
+                  "kind": "stack",
+                  "pattern": {
+                    "kind": "generic"
+                  },
+                  "recipe": {
+                    "id": "flex_default"
+                  },
+                  "supportedV1": [],
+                  "confidence": {
+                    "score": 0.76,
+                    "band": "high"
+                  },
+                  "source": {
+                    "figmaType": null,
+                    "type": "section",
+                    "role": "section",
+                    "semanticRole": "section",
+                    "componentGuess": "section"
+                  },
+                  "layout": {
+                    "mode": "flex",
+                    "flexDirection": "column",
+                    "bounds": {
+                      "x": 648,
+                      "y": 0,
+                      "width": 200,
+                      "height": 140
+                    },
+                    "zIndex": null
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "rootCount": 1,
+        "totalNodes": 9
+      }
+    },
+    "confidence": {
+      "bandCounts": {
+        "high": 5,
+        "medium": 4,
+        "low": 0
+      },
+      "needsManualCount": 0,
+      "lowConfidenceRootCount": 0,
+      "lowConfidenceRoots": [],
+      "lowConfidenceNodes": [],
+      "rasterSliceCandidateCount": 0,
+      "rasterSliceCandidateRootCount": 0,
+      "rasterSliceCandidateRootIds": []
+    },
+    "responsive": {
+      "mode": "single",
+      "frameCount": 1,
+      "frames": [
+        {
+          "id": "golden-footer-row",
+          "name": "Footer",
+          "breakpoint": null,
+          "width": 920
+        }
+      ]
+    },
+    "designTokens": {
+      "version": "1.0",
+      "colors": [],
+      "typography": [],
+      "source": "derived"
+    },
+    "paintFidelity": {
+      "nodesWithEffects": [],
+      "nodesWithGradientPaints": [],
+      "nodesWithAdvancedBlendModes": [],
+      "totals": {
+        "effects": 0,
+        "gradients": 0,
+        "advancedBlendModes": 0
+      }
+    },
+    "mapping": {
+      "absoluteLayoutChildCount": 0,
+      "nodesWithStrokeWeight": 0,
+      "nodesWithTypographyTextCase": 0,
+      "figmaVideoLayerCount": 0,
+      "imageScaleModeHistogram": {}
+    },
+    "assets": {
+      "uniqueAssetCount": 0,
+      "totalImageRefs": 0,
+      "dedupeReuseCount": 0,
+      "dedupeRatio": 0,
+      "estimatedPayloadBytes": 0,
+      "unresolvedRefCount": 0,
+      "unresolvedRefs": []
+    },
+    "conversionPlan": {
+      "version": "1.0",
+      "mode": "hybrid",
+      "pageId": "Fixture",
+      "pageType": "single_section",
+      "pageContext": {
+        "sectionCount": 1,
+        "pageWidth": 920,
+        "hasHeader": false,
+        "hasFooter": false,
+        "heroSectionIndex": null,
+        "firstContentSectionIndex": 0,
+        "pricingCount": 0,
+        "faqCount": 0,
+        "formCount": 0,
+        "cardGridCount": 0,
+        "ctaCount": 0,
+        "sectionSummaries": [
+          {
+            "index": 0,
+            "sourceNodeId": "golden-footer-row",
+            "name": "Footer",
+            "pageSectionType": "generic",
+            "pageSectionConfidence": 0.4,
+            "strategy": "editable_elementor"
+          }
+        ]
+      },
+      "elementorProEnabled": false,
+      "globalFlags": {
+        "version": "1.0",
+        "stickyHeader": false,
+        "stickyHeaderSectionId": null,
+        "fullWidthHero": false,
+        "hasFooter": false,
+        "prominentFooterCta": false,
+        "elementorProRecommended": false,
+        "menuBehavior": "inline"
+      },
+      "visualQa": null,
+      "supportSummary": {
+        "supported": 5,
+        "hybrid": 0,
+        "manual_review": 4,
+        "unsupported": 0,
+        "total": 9
+      },
+      "summary": {
+        "editableCount": 5,
+        "svgFallbackCount": 0,
+        "pngFallbackCount": 0,
+        "hybridCount": 0,
+        "manualReviewCount": 4
+      },
+      "sections": [
+        {
+          "sourceNodeId": "golden-footer-row",
+          "elementorElementId": "2662af1da55f1a80",
+          "name": "Footer",
+          "sectionType": "equal_columns_row",
+          "pageSectionType": "generic",
+          "pageSectionConfidence": 0.4,
+          "pageSectionAlternates": [],
+          "strategy": "editable_elementor",
+          "confidence": 0.94,
+          "complexity": {
+            "hasVectors": false,
+            "hasGradient": false,
+            "hasEffects": false,
+            "hasOverlap": false,
+            "hasMask": false,
+            "hasAbsoluteChildren": false,
+            "hasRotation": false,
+            "hasBlur": false,
+            "messinessScore": 0.36
+          },
+          "fallbackAssetRef": null,
+          "fallbackBgAssetRef": null,
+          "fallbackSvgAssetRef": null,
+          "fallbackFormat": null,
+          "preserveEditableChildIds": [],
+          "reason": "Supported V1 pattern with high confidence and low complexity.",
+          "classifier": null,
+          "pageContext": {
+            "sectionIndex": 0,
+            "totalSections": 1,
+            "position": "top",
+            "pageType": "single_section",
+            "isHeroZone": false,
+            "isFirstContent": true,
+            "isHeader": false,
+            "isFooter": false,
+            "pageWidth": 920
+          },
+          "layoutPlan": {
+            "containerWidth": "boxed",
+            "maxWidth": 920,
+            "contentMaxWidth": null,
+            "direction": "row",
+            "justifyContent": "flex-start",
+            "alignItems": "center",
+            "gap": 24,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "minHeight": null,
+            "flexWrap": null,
+            "columnRatios": [
+              {
+                "childSourceNodeId": "golden-footer-row-col-1",
+                "childIndex": 0,
+                "flexBasisPercent": 25
+              },
+              {
+                "childSourceNodeId": "golden-footer-row-col-2",
+                "childIndex": 1,
+                "flexBasisPercent": 25
+              },
+              {
+                "childSourceNodeId": "golden-footer-row-col-3",
+                "childIndex": 2,
+                "flexBasisPercent": 25
+              },
+              {
+                "childSourceNodeId": "golden-footer-row-col-4",
+                "childIndex": 3,
+                "flexBasisPercent": 25
+              }
+            ]
+          },
+          "responsivePlan": {
+            "desktop": {
+              "flexWrap": "wrap"
+            },
+            "tablet": {
+              "direction": "column"
+            },
+            "mobile": {
+              "direction": "column"
+            }
+          },
+          "elementorWidget": "container",
+          "elementorWidgetEffective": "container",
+          "elementorWidgetRequiresPro": false,
+          "widgetPlan": {
+            "primaryWidget": "container",
+            "effectiveWidget": "container",
+            "renderMode": "free_composite",
+            "requiresPro": false,
+            "proEnabled": false,
+            "confidence": 0.4,
+            "reason": "generic → container (free_composite; free composite (no pro evidence))",
+            "alternates": [
+              {
+                "widget": "heading",
+                "effectiveWidget": "heading",
+                "requiresPro": false,
+                "confidence": 0.35
+              },
+              {
+                "widget": "text-editor",
+                "effectiveWidget": "text-editor",
+                "requiresPro": false,
+                "confidence": 0.35
+              },
+              {
+                "widget": "image",
+                "effectiveWidget": "image",
+                "requiresPro": false,
+                "confidence": 0.35
+              }
+            ],
+            "widgetStack": [
+              "container"
+            ],
+            "proWidgetHint": null,
+            "proEvidenceReason": "free composite (no pro evidence)"
+          },
+          "support": "supported",
+          "supportReason": "Supported V1 pattern with high confidence and low complexity.",
+          "componentCapability": {
+            "coverage": "hybrid",
+            "notes": "Generic container composite"
+          },
+          "visualQa": null,
+          "children": [
+            {
+              "sourceNodeId": "golden-footer-row-col-1",
+              "elementorElementId": "9f591131cc0abd69",
+              "name": "Footer Column 1",
+              "sectionType": "stack",
+              "pageSectionType": "generic",
+              "pageSectionConfidence": 0.4,
+              "pageSectionAlternates": [],
+              "strategy": "manual_review",
+              "confidence": 0.68,
+              "complexity": {
+                "hasVectors": false,
+                "hasGradient": false,
+                "hasEffects": false,
+                "hasOverlap": false,
+                "hasMask": false,
+                "hasAbsoluteChildren": false,
+                "hasRotation": false,
+                "hasBlur": false,
+                "messinessScore": 0.64
+              },
+              "fallbackAssetRef": null,
+              "fallbackBgAssetRef": null,
+              "fallbackSvgAssetRef": null,
+              "fallbackFormat": null,
+              "preserveEditableChildIds": [],
+              "reason": "High messiness on generic structure; raster or manual review.",
+              "classifier": null,
+              "pageContext": {
+                "sectionIndex": 0,
+                "totalSections": 1,
+                "position": "top",
+                "pageType": "single_section",
+                "isHeroZone": false,
+                "isFirstContent": true,
+                "isHeader": false,
+                "isFooter": false,
+                "pageWidth": 920
+              },
+              "layoutPlan": {
+                "containerWidth": "boxed",
+                "maxWidth": 200,
+                "contentMaxWidth": null,
+                "direction": "column",
+                "justifyContent": "flex-start",
+                "alignItems": "flex-start",
+                "gap": 0,
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "minHeight": null,
+                "flexWrap": null,
+                "columnRatios": []
+              },
+              "responsivePlan": {
+                "desktop": {},
+                "tablet": {},
+                "mobile": {}
+              },
+              "elementorWidget": "html",
+              "elementorWidgetEffective": "html",
+              "elementorWidgetRequiresPro": false,
+              "widgetPlan": {
+                "primaryWidget": "html",
+                "effectiveWidget": "html",
+                "renderMode": "manual_review",
+                "requiresPro": false,
+                "proEnabled": false,
+                "confidence": 0.5,
+                "reason": "manual_review strategy",
+                "alternates": [],
+                "widgetStack": [
+                  "html"
+                ],
+                "proWidgetHint": null,
+                "proEvidenceReason": null
+              },
+              "support": "manual_review",
+              "supportReason": "High messiness on generic structure; raster or manual review.",
+              "componentCapability": {
+                "coverage": "hybrid",
+                "notes": "Generic container composite"
+              },
+              "visualQa": null,
+              "children": [
+                {
+                  "sourceNodeId": "gf-col1",
+                  "elementorElementId": "584b11c1f3cdf9e6",
+                  "name": "Col1",
+                  "sectionType": "stack",
+                  "pageSectionType": "generic",
+                  "pageSectionConfidence": 0.4,
+                  "pageSectionAlternates": [],
+                  "strategy": "editable_elementor",
+                  "confidence": 0.76,
+                  "complexity": {
+                    "hasVectors": false,
+                    "hasGradient": false,
+                    "hasEffects": false,
+                    "hasOverlap": false,
+                    "hasMask": false,
+                    "hasAbsoluteChildren": false,
+                    "hasRotation": false,
+                    "hasBlur": false,
+                    "messinessScore": 0.54
+                  },
+                  "fallbackAssetRef": null,
+                  "fallbackBgAssetRef": null,
+                  "fallbackSvgAssetRef": null,
+                  "fallbackFormat": null,
+                  "preserveEditableChildIds": [],
+                  "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "classifier": null,
+                  "pageContext": {
+                    "sectionIndex": 0,
+                    "totalSections": 1,
+                    "position": "top",
+                    "pageType": "single_section",
+                    "isHeroZone": false,
+                    "isFirstContent": true,
+                    "isHeader": false,
+                    "isFooter": false,
+                    "pageWidth": 920
+                  },
+                  "layoutPlan": {
+                    "containerWidth": "boxed",
+                    "maxWidth": 200,
+                    "contentMaxWidth": null,
+                    "direction": "column",
+                    "justifyContent": "flex-start",
+                    "alignItems": "flex-start",
+                    "gap": 0,
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "minHeight": null,
+                    "flexWrap": null,
+                    "columnRatios": []
+                  },
+                  "responsivePlan": {
+                    "desktop": {},
+                    "tablet": {},
+                    "mobile": {}
+                  },
+                  "elementorWidget": "container",
+                  "elementorWidgetEffective": "container",
+                  "elementorWidgetRequiresPro": false,
+                  "widgetPlan": {
+                    "primaryWidget": "container",
+                    "effectiveWidget": "container",
+                    "renderMode": "free_composite",
+                    "requiresPro": false,
+                    "proEnabled": false,
+                    "confidence": 0.4,
+                    "reason": "generic → container (free_composite; free composite (no pro evidence))",
+                    "alternates": [
+                      {
+                        "widget": "heading",
+                        "effectiveWidget": "heading",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "text-editor",
+                        "effectiveWidget": "text-editor",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "image",
+                        "effectiveWidget": "image",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      }
+                    ],
+                    "widgetStack": [
+                      "container"
+                    ],
+                    "proWidgetHint": null,
+                    "proEvidenceReason": "free composite (no pro evidence)"
+                  },
+                  "support": "supported",
+                  "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "componentCapability": {
+                    "coverage": "hybrid",
+                    "notes": "Generic container composite"
+                  },
+                  "visualQa": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "sourceNodeId": "golden-footer-row-col-2",
+              "elementorElementId": "df16f2f93df627a5",
+              "name": "Footer Column 2",
+              "sectionType": "stack",
+              "pageSectionType": "generic",
+              "pageSectionConfidence": 0.4,
+              "pageSectionAlternates": [],
+              "strategy": "manual_review",
+              "confidence": 0.68,
+              "complexity": {
+                "hasVectors": false,
+                "hasGradient": false,
+                "hasEffects": false,
+                "hasOverlap": false,
+                "hasMask": false,
+                "hasAbsoluteChildren": false,
+                "hasRotation": false,
+                "hasBlur": false,
+                "messinessScore": 0.64
+              },
+              "fallbackAssetRef": null,
+              "fallbackBgAssetRef": null,
+              "fallbackSvgAssetRef": null,
+              "fallbackFormat": null,
+              "preserveEditableChildIds": [],
+              "reason": "High messiness on generic structure; raster or manual review.",
+              "classifier": null,
+              "pageContext": {
+                "sectionIndex": 0,
+                "totalSections": 1,
+                "position": "top",
+                "pageType": "single_section",
+                "isHeroZone": false,
+                "isFirstContent": true,
+                "isHeader": false,
+                "isFooter": false,
+                "pageWidth": 920
+              },
+              "layoutPlan": {
+                "containerWidth": "boxed",
+                "maxWidth": 200,
+                "contentMaxWidth": null,
+                "direction": "column",
+                "justifyContent": "flex-start",
+                "alignItems": "flex-start",
+                "gap": 0,
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "minHeight": null,
+                "flexWrap": null,
+                "columnRatios": []
+              },
+              "responsivePlan": {
+                "desktop": {},
+                "tablet": {},
+                "mobile": {}
+              },
+              "elementorWidget": "html",
+              "elementorWidgetEffective": "html",
+              "elementorWidgetRequiresPro": false,
+              "widgetPlan": {
+                "primaryWidget": "html",
+                "effectiveWidget": "html",
+                "renderMode": "manual_review",
+                "requiresPro": false,
+                "proEnabled": false,
+                "confidence": 0.5,
+                "reason": "manual_review strategy",
+                "alternates": [],
+                "widgetStack": [
+                  "html"
+                ],
+                "proWidgetHint": null,
+                "proEvidenceReason": null
+              },
+              "support": "manual_review",
+              "supportReason": "High messiness on generic structure; raster or manual review.",
+              "componentCapability": {
+                "coverage": "hybrid",
+                "notes": "Generic container composite"
+              },
+              "visualQa": null,
+              "children": [
+                {
+                  "sourceNodeId": "gf-col2",
+                  "elementorElementId": "509f37a82fe84ded",
+                  "name": "Col2",
+                  "sectionType": "stack",
+                  "pageSectionType": "generic",
+                  "pageSectionConfidence": 0.4,
+                  "pageSectionAlternates": [],
+                  "strategy": "editable_elementor",
+                  "confidence": 0.76,
+                  "complexity": {
+                    "hasVectors": false,
+                    "hasGradient": false,
+                    "hasEffects": false,
+                    "hasOverlap": false,
+                    "hasMask": false,
+                    "hasAbsoluteChildren": false,
+                    "hasRotation": false,
+                    "hasBlur": false,
+                    "messinessScore": 0.54
+                  },
+                  "fallbackAssetRef": null,
+                  "fallbackBgAssetRef": null,
+                  "fallbackSvgAssetRef": null,
+                  "fallbackFormat": null,
+                  "preserveEditableChildIds": [],
+                  "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "classifier": null,
+                  "pageContext": {
+                    "sectionIndex": 0,
+                    "totalSections": 1,
+                    "position": "top",
+                    "pageType": "single_section",
+                    "isHeroZone": false,
+                    "isFirstContent": true,
+                    "isHeader": false,
+                    "isFooter": false,
+                    "pageWidth": 920
+                  },
+                  "layoutPlan": {
+                    "containerWidth": "boxed",
+                    "maxWidth": 200,
+                    "contentMaxWidth": null,
+                    "direction": "column",
+                    "justifyContent": "flex-start",
+                    "alignItems": "flex-start",
+                    "gap": 0,
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "minHeight": null,
+                    "flexWrap": null,
+                    "columnRatios": []
+                  },
+                  "responsivePlan": {
+                    "desktop": {},
+                    "tablet": {},
+                    "mobile": {}
+                  },
+                  "elementorWidget": "container",
+                  "elementorWidgetEffective": "container",
+                  "elementorWidgetRequiresPro": false,
+                  "widgetPlan": {
+                    "primaryWidget": "container",
+                    "effectiveWidget": "container",
+                    "renderMode": "free_composite",
+                    "requiresPro": false,
+                    "proEnabled": false,
+                    "confidence": 0.4,
+                    "reason": "generic → container (free_composite; free composite (no pro evidence))",
+                    "alternates": [
+                      {
+                        "widget": "heading",
+                        "effectiveWidget": "heading",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "text-editor",
+                        "effectiveWidget": "text-editor",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "image",
+                        "effectiveWidget": "image",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      }
+                    ],
+                    "widgetStack": [
+                      "container"
+                    ],
+                    "proWidgetHint": null,
+                    "proEvidenceReason": "free composite (no pro evidence)"
+                  },
+                  "support": "supported",
+                  "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "componentCapability": {
+                    "coverage": "hybrid",
+                    "notes": "Generic container composite"
+                  },
+                  "visualQa": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "sourceNodeId": "golden-footer-row-col-3",
+              "elementorElementId": "5729eb9618a4139d",
+              "name": "Footer Column 3",
+              "sectionType": "stack",
+              "pageSectionType": "generic",
+              "pageSectionConfidence": 0.4,
+              "pageSectionAlternates": [],
+              "strategy": "manual_review",
+              "confidence": 0.68,
+              "complexity": {
+                "hasVectors": false,
+                "hasGradient": false,
+                "hasEffects": false,
+                "hasOverlap": false,
+                "hasMask": false,
+                "hasAbsoluteChildren": false,
+                "hasRotation": false,
+                "hasBlur": false,
+                "messinessScore": 0.64
+              },
+              "fallbackAssetRef": null,
+              "fallbackBgAssetRef": null,
+              "fallbackSvgAssetRef": null,
+              "fallbackFormat": null,
+              "preserveEditableChildIds": [],
+              "reason": "High messiness on generic structure; raster or manual review.",
+              "classifier": null,
+              "pageContext": {
+                "sectionIndex": 0,
+                "totalSections": 1,
+                "position": "top",
+                "pageType": "single_section",
+                "isHeroZone": false,
+                "isFirstContent": true,
+                "isHeader": false,
+                "isFooter": false,
+                "pageWidth": 920
+              },
+              "layoutPlan": {
+                "containerWidth": "boxed",
+                "maxWidth": 200,
+                "contentMaxWidth": null,
+                "direction": "column",
+                "justifyContent": "flex-start",
+                "alignItems": "flex-start",
+                "gap": 0,
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "minHeight": null,
+                "flexWrap": null,
+                "columnRatios": []
+              },
+              "responsivePlan": {
+                "desktop": {},
+                "tablet": {},
+                "mobile": {}
+              },
+              "elementorWidget": "html",
+              "elementorWidgetEffective": "html",
+              "elementorWidgetRequiresPro": false,
+              "widgetPlan": {
+                "primaryWidget": "html",
+                "effectiveWidget": "html",
+                "renderMode": "manual_review",
+                "requiresPro": false,
+                "proEnabled": false,
+                "confidence": 0.5,
+                "reason": "manual_review strategy",
+                "alternates": [],
+                "widgetStack": [
+                  "html"
+                ],
+                "proWidgetHint": null,
+                "proEvidenceReason": null
+              },
+              "support": "manual_review",
+              "supportReason": "High messiness on generic structure; raster or manual review.",
+              "componentCapability": {
+                "coverage": "hybrid",
+                "notes": "Generic container composite"
+              },
+              "visualQa": null,
+              "children": [
+                {
+                  "sourceNodeId": "gf-col3",
+                  "elementorElementId": "77b31e32513858b5",
+                  "name": "Col3",
+                  "sectionType": "stack",
+                  "pageSectionType": "generic",
+                  "pageSectionConfidence": 0.4,
+                  "pageSectionAlternates": [],
+                  "strategy": "editable_elementor",
+                  "confidence": 0.76,
+                  "complexity": {
+                    "hasVectors": false,
+                    "hasGradient": false,
+                    "hasEffects": false,
+                    "hasOverlap": false,
+                    "hasMask": false,
+                    "hasAbsoluteChildren": false,
+                    "hasRotation": false,
+                    "hasBlur": false,
+                    "messinessScore": 0.54
+                  },
+                  "fallbackAssetRef": null,
+                  "fallbackBgAssetRef": null,
+                  "fallbackSvgAssetRef": null,
+                  "fallbackFormat": null,
+                  "preserveEditableChildIds": [],
+                  "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "classifier": null,
+                  "pageContext": {
+                    "sectionIndex": 0,
+                    "totalSections": 1,
+                    "position": "top",
+                    "pageType": "single_section",
+                    "isHeroZone": false,
+                    "isFirstContent": true,
+                    "isHeader": false,
+                    "isFooter": false,
+                    "pageWidth": 920
+                  },
+                  "layoutPlan": {
+                    "containerWidth": "boxed",
+                    "maxWidth": 200,
+                    "contentMaxWidth": null,
+                    "direction": "column",
+                    "justifyContent": "flex-start",
+                    "alignItems": "flex-start",
+                    "gap": 0,
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "minHeight": null,
+                    "flexWrap": null,
+                    "columnRatios": []
+                  },
+                  "responsivePlan": {
+                    "desktop": {},
+                    "tablet": {},
+                    "mobile": {}
+                  },
+                  "elementorWidget": "container",
+                  "elementorWidgetEffective": "container",
+                  "elementorWidgetRequiresPro": false,
+                  "widgetPlan": {
+                    "primaryWidget": "container",
+                    "effectiveWidget": "container",
+                    "renderMode": "free_composite",
+                    "requiresPro": false,
+                    "proEnabled": false,
+                    "confidence": 0.4,
+                    "reason": "generic → container (free_composite; free composite (no pro evidence))",
+                    "alternates": [
+                      {
+                        "widget": "heading",
+                        "effectiveWidget": "heading",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "text-editor",
+                        "effectiveWidget": "text-editor",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "image",
+                        "effectiveWidget": "image",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      }
+                    ],
+                    "widgetStack": [
+                      "container"
+                    ],
+                    "proWidgetHint": null,
+                    "proEvidenceReason": "free composite (no pro evidence)"
+                  },
+                  "support": "supported",
+                  "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "componentCapability": {
+                    "coverage": "hybrid",
+                    "notes": "Generic container composite"
+                  },
+                  "visualQa": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "sourceNodeId": "golden-footer-row-col-4",
+              "elementorElementId": "96ac3caac38b7179",
+              "name": "Footer Column 4",
+              "sectionType": "stack",
+              "pageSectionType": "generic",
+              "pageSectionConfidence": 0.4,
+              "pageSectionAlternates": [],
+              "strategy": "manual_review",
+              "confidence": 0.68,
+              "complexity": {
+                "hasVectors": false,
+                "hasGradient": false,
+                "hasEffects": false,
+                "hasOverlap": false,
+                "hasMask": false,
+                "hasAbsoluteChildren": false,
+                "hasRotation": false,
+                "hasBlur": false,
+                "messinessScore": 0.64
+              },
+              "fallbackAssetRef": null,
+              "fallbackBgAssetRef": null,
+              "fallbackSvgAssetRef": null,
+              "fallbackFormat": null,
+              "preserveEditableChildIds": [],
+              "reason": "High messiness on generic structure; raster or manual review.",
+              "classifier": null,
+              "pageContext": {
+                "sectionIndex": 0,
+                "totalSections": 1,
+                "position": "top",
+                "pageType": "single_section",
+                "isHeroZone": false,
+                "isFirstContent": true,
+                "isHeader": false,
+                "isFooter": false,
+                "pageWidth": 920
+              },
+              "layoutPlan": {
+                "containerWidth": "boxed",
+                "maxWidth": 200,
+                "contentMaxWidth": null,
+                "direction": "column",
+                "justifyContent": "flex-start",
+                "alignItems": "flex-start",
+                "gap": 0,
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "minHeight": null,
+                "flexWrap": null,
+                "columnRatios": []
+              },
+              "responsivePlan": {
+                "desktop": {},
+                "tablet": {},
+                "mobile": {}
+              },
+              "elementorWidget": "html",
+              "elementorWidgetEffective": "html",
+              "elementorWidgetRequiresPro": false,
+              "widgetPlan": {
+                "primaryWidget": "html",
+                "effectiveWidget": "html",
+                "renderMode": "manual_review",
+                "requiresPro": false,
+                "proEnabled": false,
+                "confidence": 0.5,
+                "reason": "manual_review strategy",
+                "alternates": [],
+                "widgetStack": [
+                  "html"
+                ],
+                "proWidgetHint": null,
+                "proEvidenceReason": null
+              },
+              "support": "manual_review",
+              "supportReason": "High messiness on generic structure; raster or manual review.",
+              "componentCapability": {
+                "coverage": "hybrid",
+                "notes": "Generic container composite"
+              },
+              "visualQa": null,
+              "children": [
+                {
+                  "sourceNodeId": "gf-col4",
+                  "elementorElementId": "979184800d95f24f",
+                  "name": "Col4",
+                  "sectionType": "stack",
+                  "pageSectionType": "generic",
+                  "pageSectionConfidence": 0.4,
+                  "pageSectionAlternates": [],
+                  "strategy": "editable_elementor",
+                  "confidence": 0.76,
+                  "complexity": {
+                    "hasVectors": false,
+                    "hasGradient": false,
+                    "hasEffects": false,
+                    "hasOverlap": false,
+                    "hasMask": false,
+                    "hasAbsoluteChildren": false,
+                    "hasRotation": false,
+                    "hasBlur": false,
+                    "messinessScore": 0.54
+                  },
+                  "fallbackAssetRef": null,
+                  "fallbackBgAssetRef": null,
+                  "fallbackSvgAssetRef": null,
+                  "fallbackFormat": null,
+                  "preserveEditableChildIds": [],
+                  "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "classifier": null,
+                  "pageContext": {
+                    "sectionIndex": 0,
+                    "totalSections": 1,
+                    "position": "top",
+                    "pageType": "single_section",
+                    "isHeroZone": false,
+                    "isFirstContent": true,
+                    "isHeader": false,
+                    "isFooter": false,
+                    "pageWidth": 920
+                  },
+                  "layoutPlan": {
+                    "containerWidth": "boxed",
+                    "maxWidth": 200,
+                    "contentMaxWidth": null,
+                    "direction": "column",
+                    "justifyContent": "flex-start",
+                    "alignItems": "flex-start",
+                    "gap": 0,
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "minHeight": null,
+                    "flexWrap": null,
+                    "columnRatios": []
+                  },
+                  "responsivePlan": {
+                    "desktop": {},
+                    "tablet": {},
+                    "mobile": {}
+                  },
+                  "elementorWidget": "container",
+                  "elementorWidgetEffective": "container",
+                  "elementorWidgetRequiresPro": false,
+                  "widgetPlan": {
+                    "primaryWidget": "container",
+                    "effectiveWidget": "container",
+                    "renderMode": "free_composite",
+                    "requiresPro": false,
+                    "proEnabled": false,
+                    "confidence": 0.4,
+                    "reason": "generic → container (free_composite; free composite (no pro evidence))",
+                    "alternates": [
+                      {
+                        "widget": "heading",
+                        "effectiveWidget": "heading",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "text-editor",
+                        "effectiveWidget": "text-editor",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      },
+                      {
+                        "widget": "image",
+                        "effectiveWidget": "image",
+                        "requiresPro": false,
+                        "confidence": 0.35
+                      }
+                    ],
+                    "widgetStack": [
+                      "container"
+                    ],
+                    "proWidgetHint": null,
+                    "proEvidenceReason": "free composite (no pro evidence)"
+                  },
+                  "support": "supported",
+                  "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+                  "componentCapability": {
+                    "coverage": "hybrid",
+                    "notes": "Generic container composite"
+                  },
+                  "visualQa": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "documentSanity": {
+      "warnings": [],
+      "stats": {
+        "nodeCount": 5,
+        "maxDepth": 2
+      }
+    },
+    "warnings": [
+      "Legacy payload contract detected (1.0). Upgrade plugin to enable richer reconstruction.",
+      "Payload missing preferred capabilities: raw-geometry, raw-layout, raw-appearance, raw-paint-effects-v1, raw-text-runs, raw-component-metadata, asset-registry-v1",
+      "Conversion plan: 4 section(s) need manual_review before publish."
+    ],
+    "rubric": {
+      "score": 4,
+      "maxScore": 4,
+      "pass": true,
+      "checks": [
+        {
+          "id": "document.content",
+          "pass": true,
+          "message": "Elementor document has root content"
+        },
+        {
+          "id": "document.sanity",
+          "pass": true,
+          "message": "Document passes sanity validation"
+        },
+        {
+          "id": "document.nodeCount",
+          "pass": true,
+          "message": "Tree has at least one node"
+        },
+        {
+          "id": "document.maxDepth",
+          "pass": true,
+          "message": "Tree depth is at least 1"
+        }
+      ]
+    },
+    "meta": {
+      "mode": "full",
+      "recommendation": {
+        "exportProfile": "full",
+        "diagnosticsMode": "full",
+        "estimatedCost": "low",
+        "reasons": [
+          "fidelity-gaps-detected"
+        ]
+      },
+      "designMessiness": {
+        "highMessyRegionCount": 4,
+        "mediumMessyRegionCount": 5,
+        "lowMessyRegionCount": 0,
+        "maxMessinessScore": 0.64,
+        "recommendation": "hybrid_or_perfect_match"
+      },
+      "assetStrategy": "upload",
+      "tokenStrategy": "global",
+      "applyKitGlobals": true
+    },
+    "manualReviewContract": {
+      "version": "1.0",
+      "generatedAt": "2026-05-27T10:31:09.947Z",
+      "plannerMode": "hybrid",
+      "requiresAttention": 4,
+      "counts": {
+        "total": 9,
+        "supported": 5,
+        "hybrid": 0,
+        "manual_review": 4,
+        "unsupported": 0,
+        "lowConfidence": 0,
+        "fallbackHeavy": 0
+      },
+      "supportSummary": {
+        "supported": 5,
+        "hybrid": 0,
+        "manual_review": 4,
+        "unsupported": 0,
+        "total": 9
+      },
+      "lowConfidenceSections": [],
+      "fallbackHeavySections": [],
+      "hybridSections": [],
+      "manualAdjustmentSections": [
+        {
+          "sourceNodeId": "golden-footer-row-col-1",
+          "elementorElementId": "9f591131cc0abd69",
+          "name": "Footer Column 1",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-2",
+          "elementorElementId": "df16f2f93df627a5",
+          "name": "Footer Column 2",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-3",
+          "elementorElementId": "5729eb9618a4139d",
+          "name": "Footer Column 3",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-4",
+          "elementorElementId": "96ac3caac38b7179",
+          "name": "Footer Column 4",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        }
+      ],
+      "unsupportedSections": [],
+      "supportedSections": [
+        {
+          "sourceNodeId": "golden-footer-row",
+          "elementorElementId": "2662af1da55f1a80",
+          "name": "Footer",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Supported V1 pattern with high confidence and low complexity.",
+          "confidence": 0.94,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Supported V1 pattern with high confidence and low complexity.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col1",
+          "elementorElementId": "584b11c1f3cdf9e6",
+          "name": "Col1",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col2",
+          "elementorElementId": "509f37a82fe84ded",
+          "name": "Col2",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col3",
+          "elementorElementId": "77b31e32513858b5",
+          "name": "Col3",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col4",
+          "elementorElementId": "979184800d95f24f",
+          "name": "Col4",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        }
+      ],
+      "sections": [
+        {
+          "sourceNodeId": "golden-footer-row",
+          "elementorElementId": "2662af1da55f1a80",
+          "name": "Footer",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Supported V1 pattern with high confidence and low complexity.",
+          "confidence": 0.94,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Supported V1 pattern with high confidence and low complexity.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-1",
+          "elementorElementId": "9f591131cc0abd69",
+          "name": "Footer Column 1",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col1",
+          "elementorElementId": "584b11c1f3cdf9e6",
+          "name": "Col1",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-2",
+          "elementorElementId": "df16f2f93df627a5",
+          "name": "Footer Column 2",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col2",
+          "elementorElementId": "509f37a82fe84ded",
+          "name": "Col2",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-3",
+          "elementorElementId": "5729eb9618a4139d",
+          "name": "Footer Column 3",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col3",
+          "elementorElementId": "77b31e32513858b5",
+          "name": "Col3",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "golden-footer-row-col-4",
+          "elementorElementId": "96ac3caac38b7179",
+          "name": "Footer Column 4",
+          "pageSectionType": "generic",
+          "strategy": "manual_review",
+          "support": "manual_review",
+          "supportReason": "High messiness on generic structure; raster or manual review.",
+          "confidence": 0.68,
+          "visualScore": null,
+          "primaryWidget": "html",
+          "effectiveWidget": "html",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "High messiness on generic structure; raster or manual review.",
+          "fallbackAssetRef": null
+        },
+        {
+          "sourceNodeId": "gf-col4",
+          "elementorElementId": "979184800d95f24f",
+          "name": "Col4",
+          "pageSectionType": "generic",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "confidence": 0.76,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "hybrid",
+          "reason": "Medium confidence or messy client layout; hybrid when copy should stay editable.",
+          "fallbackAssetRef": null
+        }
+      ],
+      "exportReadiness": null,
+      "accessibility": null
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sourceItemCount": 1,
+  "documentNodeCount": 5,
+  "documentMaxDepth": 2,
+  "responsiveMode": "single",
+  "rootPatternKind": "logo_strip",
+  "rootRecipe": "[object Object]",
+  "supportedV1": true,
+  "widgetTypes": {
+    "image": 4
+  },
+  "containerCount": 1,
+  "hideMobileCount": 0,
+  "hideDesktopCount": 0,
+  "flexDirectionMobileColumnCount": 1,
+  "warningCount": 2,
+  "plannerMode": "hybrid",
+  "planSectionCount": 1,
+  "planEditableCount": 5,
+  "planHybridCount": 0,
+  "planPngFallbackCount": 0,
+  "planManualReviewCount": 0,
+  "confidenceBandCounts": {
+    "high": 1,
+    "medium": 8,
+    "low": 0
+  }
+}

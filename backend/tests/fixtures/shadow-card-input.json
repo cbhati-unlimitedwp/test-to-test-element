@@ -1,0 +1,40 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "golden-shadow-card",
+      "name": "Card",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": { "x": 0, "y": 0, "width": 400, "height": 220 },
+      "styles": { "width": 400, "height": 220, "backgroundColor": "#ffffffff" },
+      "raw": {
+        "layout": { "visible": true },
+        "paint": {
+          "fills": [],
+          "strokes": [],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "visible": true,
+              "color": "#00000033",
+              "offset": { "x": 0, "y": 6 },
+              "radius": 12,
+              "spread": 0
+            }
+          ]
+        }
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": []
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

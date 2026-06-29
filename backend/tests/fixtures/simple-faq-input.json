@@ -1,0 +1,102 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "faq-root",
+      "name": "FAQ block",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": { "x": 0, "y": 0, "width": 720, "height": 520 },
+      "styles": {
+        "width": 720,
+        "height": 520,
+        "itemSpacing": 16,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "faq-q1",
+          "name": "Question 1",
+          "type": "heading",
+          "role": "heading",
+          "text": "Shipping",
+          "layout": "none",
+          "bounds": { "x": 0, "y": 0, "width": 680, "height": 36 },
+          "styles": { "fontSize": 20, "fontWeight": 600, "textColor": "#111111ff" },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "faq-a1",
+          "name": "Answer 1",
+          "type": "text",
+          "role": "text",
+          "text": "We ship within 2 business days.",
+          "layout": "none",
+          "bounds": { "x": 0, "y": 52, "width": 680, "height": 48 },
+          "styles": { "fontSize": 16, "fontWeight": 400, "textColor": "#333333ff" },
+          "semantic": {
+            "confidence": 0.88,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "faq-q2",
+          "name": "Question 2",
+          "type": "heading",
+          "role": "heading",
+          "text": "Returns",
+          "layout": "none",
+          "bounds": { "x": 0, "y": 116, "width": 680, "height": 36 },
+          "styles": { "fontSize": 20, "fontWeight": 600, "textColor": "#111111ff" },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "faq-a2",
+          "name": "Answer 2",
+          "type": "text",
+          "role": "text",
+          "text": "30-day return window on unused items.",
+          "layout": "none",
+          "bounds": { "x": 0, "y": 168, "width": 680, "height": 48 },
+          "styles": { "fontSize": 16, "fontWeight": 400, "textColor": "#333333ff" },
+          "semantic": {
+            "confidence": 0.88,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

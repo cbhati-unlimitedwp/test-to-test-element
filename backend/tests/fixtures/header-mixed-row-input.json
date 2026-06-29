@@ -1,0 +1,118 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "site-header",
+      "name": "Site header",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 72 },
+      "styles": {
+        "width": 1200,
+        "height": 72,
+        "itemSpacing": 32,
+        "primaryAxisAlignItems": "SPACE_BETWEEN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "hdr-logo",
+          "name": "Logo",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 24, "y": 16, "width": 120, "height": 40 },
+          "styles": { "width": 120, "height": 40 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "hdr-nav-home",
+          "name": "Nav Home",
+          "type": "text",
+          "role": "text",
+          "text": "Home",
+          "layout": "none",
+          "bounds": { "x": 200, "y": 24, "width": 56, "height": 24 },
+          "styles": { "fontSize": 16, "fontWeight": 500, "textColor": "#222222ff" },
+          "semantic": {
+            "role": "text",
+            "confidence": 0.88,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "hdr-nav-about",
+          "name": "Nav About",
+          "type": "text",
+          "role": "text",
+          "text": "About",
+          "layout": "none",
+          "bounds": { "x": 400, "y": 24, "width": 64, "height": 24 },
+          "styles": { "fontSize": 16, "fontWeight": 500, "textColor": "#222222ff" },
+          "semantic": {
+            "role": "text",
+            "confidence": 0.88,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "hdr-cta",
+          "name": "CTA",
+          "type": "frame",
+          "role": "button",
+          "layout": "none",
+          "bounds": { "x": 1040, "y": 18, "width": 136, "height": 36 },
+          "styles": {
+            "width": 136,
+            "height": 36,
+            "backgroundColor": "#2563ebff",
+            "borderRadius": 8,
+            "padding": { "top": 8, "right": 16, "bottom": 8, "left": 16 }
+          },
+          "semantic": {
+            "role": "button",
+            "confidence": 0.92,
+            "inferredFrom": ["fixture"]
+          },
+          "children": [
+            {
+              "id": "hdr-cta-label",
+              "name": "Get started",
+              "type": "text",
+              "role": "text",
+              "text": "Get started",
+              "layout": "none",
+              "bounds": { "x": 16, "y": 8, "width": 104, "height": 20 },
+              "styles": { "fontSize": 14, "fontWeight": 600, "textColor": "#ffffffff" },
+              "semantic": { "role": "text", "confidence": 0.85, "inferredFrom": ["fixture"] },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

@@ -1,0 +1,10 @@
+{
+  "sourceItemCount": 1,
+  "rootFlexDirection": "row",
+  "rootJustifyContent": "center",
+  "rootAlignItems": "center",
+  "childWidgetTypes": ["heading"],
+  "childAlignments": ["center"],
+  "diagnosticNodeCount": 2,
+  "diagnosticMaxDepth": 2
+}

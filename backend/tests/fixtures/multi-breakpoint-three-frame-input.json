@@ -1,0 +1,188 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "contractVersion": "2.0",
+  "capabilities": ["responsive-frames-v1"],
+  "selection": [
+    {
+      "id": "desktop-root",
+      "name": "Desktop",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "desktop",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 400 },
+      "styles": { "width": 1200, "height": 400 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "split-row",
+          "name": "Split",
+          "type": "frame",
+          "role": "section",
+          "layout": "horizontal",
+          "bounds": { "x": 0, "y": 0, "width": 1200, "height": 400 },
+          "styles": { "width": 1200, "height": 400, "itemSpacing": 32 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "media-col",
+              "name": "Media",
+              "type": "frame",
+              "role": "image",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 0, "width": 560, "height": 400 },
+              "styles": { "width": 560, "height": 400 },
+              "semantic": { "role": "image", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": []
+            },
+            {
+              "id": "copy-col",
+              "name": "Copy",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 592, "y": 0, "width": 608, "height": 400 },
+              "styles": { "width": 608, "height": 400 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "title-d",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Desktop headline",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 400, "height": 48 },
+                  "styles": { "fontSize": 32 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablet-root",
+      "name": "Tablet",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "tablet",
+      "bounds": { "x": 0, "y": 0, "width": 768, "height": 600 },
+      "styles": { "width": 768, "height": 600 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "split-col-t",
+          "name": "Split",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 768, "height": 600 },
+          "styles": { "width": 768, "height": 600, "itemSpacing": 24 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "media-col-t",
+              "name": "Media",
+              "type": "frame",
+              "role": "image",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 0, "width": 720, "height": 240 },
+              "styles": { "width": 720, "height": 240 },
+              "semantic": { "role": "image", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": []
+            },
+            {
+              "id": "copy-col-t",
+              "name": "Copy",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 264, "width": 720, "height": 200 },
+              "styles": { "width": 720, "height": 200 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "title-t",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Tablet headline",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 400, "height": 40 },
+                  "styles": { "fontSize": 28 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-root",
+      "name": "Mobile",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "mobile",
+      "bounds": { "x": 0, "y": 0, "width": 375, "height": 700 },
+      "styles": { "width": 375, "height": 700 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "split-col-m",
+          "name": "Split",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 375, "height": 700 },
+          "styles": { "width": 375, "height": 700, "itemSpacing": 16 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "media-col-m",
+              "name": "Media",
+              "type": "frame",
+              "role": "image",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 0, "width": 343, "height": 200 },
+              "styles": { "width": 343, "height": 200 },
+              "semantic": { "role": "image", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": []
+            },
+            {
+              "id": "copy-col-m",
+              "name": "Copy",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 220, "width": 343, "height": 200 },
+              "styles": { "width": 343, "height": 200 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "title-m",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Mobile headline",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 300, "height": 36 },
+                  "styles": { "fontSize": 24 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

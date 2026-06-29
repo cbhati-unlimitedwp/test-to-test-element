@@ -1,0 +1,112 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "logo-strip-root",
+      "name": "Logo strip",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 180 },
+      "styles": { "width": 1200, "height": 180, "itemSpacing": 32 },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "logo-1",
+          "name": "Partner 1",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 60, "y": 62, "width": 140, "height": 56 },
+          "styles": { "width": 140, "height": 56 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "logo-2",
+          "name": "Partner 2",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 300, "y": 60, "width": 140, "height": 60 },
+          "styles": { "width": 140, "height": 60 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "logo-3",
+          "name": "Partner 3",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 540, "y": 64, "width": 140, "height": 52 },
+          "styles": { "width": 140, "height": 52 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "logo-4",
+          "name": "Partner 4",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 780, "y": 58, "width": 140, "height": 64 },
+          "styles": { "width": 140, "height": 64 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

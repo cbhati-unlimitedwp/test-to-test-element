@@ -1,0 +1,12 @@
+{
+  "name": "Figma to Elementor Exporter",
+  "id": "figma-to-elementor-exporter",
+  "api": "1.0.0",
+  "editorType": ["figma"],
+  "main": "code.js",
+  "ui": "ui.html",
+  "networkAccess": {
+    "allowedDomains": ["*"],
+    "reasoning": "The plugin sends structured Figma export data to a user-configured backend API and may target local or remote WordPress-connected endpoints."
+  }
+}

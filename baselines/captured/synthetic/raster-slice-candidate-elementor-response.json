@@ -1,0 +1,1280 @@
+{
+  "source": {
+    "exportedAt": "2026-05-15T00:00:00.000Z",
+    "itemCount": 1,
+    "contractVersion": "1.0",
+    "exportProfile": "full",
+    "hasFigmaScreenshot": false,
+    "capabilities": [],
+    "assetStrategy": "upload",
+    "tokenStrategy": "global"
+  },
+  "elementorDocument": {
+    "title": "Raster Slice Fixture",
+    "type": "page",
+    "version": "0.4",
+    "page_settings": [],
+    "content": [
+      {
+        "id": "394df04760b57773",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "content_width": "boxed",
+          "flex_direction": "column",
+          "justify_content": "flex-start",
+          "align_items": "flex-start",
+          "gap": "0",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "background_background": "",
+          "background_color": "",
+          "width": {
+            "unit": "px",
+            "size": 300,
+            "sizes": []
+          },
+          "min_height": 400,
+          "position": "relative",
+          "css_classes": "fe-widget-container fe-widget-mode-free_composite"
+        },
+        "elements": [
+          {
+            "id": "6014b62789d9a89a",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "isInner": true,
+            "settings": {
+              "editor": "<p>New</p>",
+              "align": "left",
+              "text_color": "",
+              "typography_typography": "custom",
+              "typography_font_family": "",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 12,
+                "sizes": []
+              },
+              "typography_font_weight": "",
+              "typography_line_height": "",
+              "typography_letter_spacing": "",
+              "typography_text_transform": "none",
+              "typography_font_style": "normal",
+              "css_classes": "figma-raster-slice-candidate",
+              "position": "absolute",
+              "_offset_orientation_h": "start",
+              "_offset_orientation_v": "start",
+              "_offset_x": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "_offset_y": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "width": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "min_height": 20
+            },
+            "elements": []
+          },
+          {
+            "id": "cd519861dad00dd4",
+            "elType": "widget",
+            "widgetType": "heading",
+            "isInner": true,
+            "settings": {
+              "title": "Overlay title",
+              "align": "left",
+              "title_color": "",
+              "size": "medium",
+              "header_size": "h4",
+              "typography_typography": "custom",
+              "typography_font_family": "",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 24,
+                "sizes": []
+              },
+              "typography_font_weight": "",
+              "typography_line_height": "",
+              "typography_letter_spacing": "",
+              "typography_text_transform": "none",
+              "typography_font_style": "normal",
+              "position": "absolute",
+              "_offset_orientation_h": "start",
+              "_offset_orientation_v": "start",
+              "_offset_x": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "_offset_y": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "width": {
+                "unit": "px",
+                "size": 200,
+                "sizes": []
+              },
+              "min_height": 32,
+              "margin": {
+                "unit": "px",
+                "top": 10,
+                "right": "",
+                "bottom": "",
+                "left": "",
+                "isLinked": false
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "e4fa435d172b1c90",
+            "elType": "widget",
+            "widgetType": "heading",
+            "isInner": true,
+            "settings": {
+              "title": "Subtitle",
+              "align": "left",
+              "title_color": "",
+              "size": "small",
+              "header_size": "h5",
+              "typography_typography": "custom",
+              "typography_font_family": "",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 14,
+                "sizes": []
+              },
+              "typography_font_weight": "",
+              "typography_line_height": "",
+              "typography_letter_spacing": "",
+              "typography_text_transform": "none",
+              "typography_font_style": "normal",
+              "position": "absolute",
+              "_offset_orientation_h": "start",
+              "_offset_orientation_v": "start",
+              "_offset_x": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "_offset_y": {
+                "unit": "px",
+                "size": 80,
+                "sizes": []
+              },
+              "width": {
+                "unit": "px",
+                "size": 300,
+                "sizes": []
+              },
+              "min_height": 20,
+              "margin": {
+                "unit": "px",
+                "top": 8,
+                "right": "",
+                "bottom": "",
+                "left": "",
+                "isLinked": false
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "2ecfe104e516d506",
+            "elType": "widget",
+            "widgetType": "button",
+            "isInner": true,
+            "settings": {
+              "text": "Learn more",
+              "align": "left",
+              "selected_icon": {},
+              "size": "md",
+              "button_text_color": "",
+              "typography_font_family": "",
+              "typography_font_weight": "",
+              "background_color": "",
+              "padding": {
+                "unit": "px",
+                "top": "",
+                "right": "",
+                "bottom": "",
+                "left": "",
+                "isLinked": false
+              },
+              "css_classes": "figma-raster-slice-candidate",
+              "position": "absolute",
+              "_offset_orientation_h": "start",
+              "_offset_orientation_v": "start",
+              "_offset_x": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "_offset_y": {
+                "unit": "px",
+                "size": 120,
+                "sizes": []
+              },
+              "width": {
+                "unit": "px",
+                "size": 100,
+                "sizes": []
+              },
+              "min_height": 20,
+              "margin": {
+                "unit": "px",
+                "top": 20,
+                "right": "",
+                "bottom": "",
+                "left": "",
+                "isLinked": false
+              }
+            },
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "figmaImport": {
+      "irVersion": "1.0",
+      "confidence": {
+        "bandCounts": {
+          "high": 1,
+          "medium": 2,
+          "low": 2
+        },
+        "needsManualCount": 2,
+        "lowConfidenceRootCount": 0,
+        "lowConfidenceRoots": [],
+        "rasterSliceCandidateCount": 2,
+        "rasterSliceCandidateRootCount": 0
+      },
+      "designTokens": {
+        "version": "1.0",
+        "source": "derived",
+        "colorCount": 0,
+        "typographyCount": 0,
+        "colors": [],
+        "typography": []
+      },
+      "conversionPlan": {
+        "version": "1.0",
+        "mode": "hybrid",
+        "pageType": "single_section",
+        "summary": {
+          "editableCount": 0,
+          "svgFallbackCount": 0,
+          "pngFallbackCount": 0,
+          "hybridCount": 1,
+          "manualReviewCount": 0
+        },
+        "sectionCount": 1,
+        "strategies": [
+          {
+            "sourceNodeId": "chaos-root",
+            "strategy": "hybrid",
+            "confidence": 0.86,
+            "sectionType": "text_list_column"
+          }
+        ],
+        "warningCount": 0
+      },
+      "plannerMode": "hybrid"
+    }
+  },
+  "resolvedSelection": [
+    {
+      "id": "chaos-root",
+      "name": "Chaos Section",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 400
+      },
+      "styles": {
+        "width": 1200,
+        "height": 400,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "semantic": {
+        "confidence": 0.95,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": [
+          "fixture",
+          "backend-score-reconcile"
+        ],
+        "role": "section"
+      },
+      "children": [
+        {
+          "id": "abs-1",
+          "name": "Badge",
+          "type": "text",
+          "role": "text",
+          "text": "New",
+          "layout": "none",
+          "bounds": {
+            "x": 10,
+            "y": 10,
+            "width": 40,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 12
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.72,
+            "inferredFrom": [
+              "fixture",
+              "backend-score-reconcile"
+            ],
+            "role": "text"
+          },
+          "children": []
+        },
+        {
+          "id": "abs-2",
+          "name": "Title",
+          "type": "text",
+          "role": "heading",
+          "text": "Overlay title",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 40,
+            "width": 200,
+            "height": 32
+          },
+          "styles": {
+            "fontSize": 24
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.8,
+            "inferredFrom": [
+              "fixture",
+              "backend-score-reconcile"
+            ],
+            "role": "heading"
+          },
+          "children": []
+        },
+        {
+          "id": "abs-3",
+          "name": "Subtitle",
+          "type": "text",
+          "role": "heading",
+          "text": "Subtitle",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 80,
+            "width": 300,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 14
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.8,
+            "inferredFrom": [
+              "fixture",
+              "backend-score-reconcile"
+            ],
+            "role": "heading"
+          },
+          "children": []
+        },
+        {
+          "id": "abs-4",
+          "name": "CTA",
+          "type": "text",
+          "role": "button",
+          "text": "Learn more",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 120,
+            "width": 100,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 14
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.8,
+            "inferredFrom": [
+              "fixture",
+              "backend-score-reconcile"
+            ],
+            "role": "button"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "mediaUploadSelection": [
+    {
+      "id": "chaos-root",
+      "name": "Chaos Section",
+      "type": "section",
+      "role": "section",
+      "layout": "none",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 400
+      },
+      "styles": {
+        "width": 1200,
+        "height": 400,
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "semantic": {
+        "confidence": 0.35,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": [
+          "fixture"
+        ]
+      },
+      "children": [
+        {
+          "id": "abs-1",
+          "name": "Badge",
+          "type": "text",
+          "role": "text",
+          "text": "New",
+          "layout": "none",
+          "bounds": {
+            "x": 10,
+            "y": 10,
+            "width": 40,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 12
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.4,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "abs-2",
+          "name": "Title",
+          "type": "text",
+          "role": "text",
+          "text": "Overlay title",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 40,
+            "width": 200,
+            "height": 32
+          },
+          "styles": {
+            "fontSize": 24
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.4,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "abs-3",
+          "name": "Subtitle",
+          "type": "text",
+          "role": "text",
+          "text": "Subtitle",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 80,
+            "width": 300,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 14
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.4,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "abs-4",
+          "name": "CTA",
+          "type": "text",
+          "role": "text",
+          "text": "Learn more",
+          "layout": "none",
+          "bounds": {
+            "x": 20,
+            "y": 120,
+            "width": 100,
+            "height": 20
+          },
+          "styles": {
+            "fontSize": 14
+          },
+          "raw": {
+            "layout": {
+              "layoutPositioning": "ABSOLUTE"
+            }
+          },
+          "semantic": {
+            "confidence": 0.4,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "payloadValidation": {
+      "nodeCount": 5,
+      "maxDepth": 2,
+      "warnings": []
+    },
+    "reconstruction": {
+      "semanticReconciliations": 5,
+      "layoutInferences": 1,
+      "constraintLayoutInferences": 0,
+      "heroSplitNormalizations": 0,
+      "reorderedChildren": 0,
+      "sectionBandGroups": 0,
+      "columnGroups": 0,
+      "invisibleNodesSkipped": 0
+    },
+    "richText": {
+      "truncatedNodeCount": 0,
+      "truncatedNodes": []
+    },
+    "capabilities": {
+      "provided": [],
+      "exportProfile": "custom",
+      "reducedFidelityAreas": [
+        "paint-effects",
+        "rich-text-runs"
+      ],
+      "recommendedCapabilities": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "missingPreferred": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "contractVersion": "1.0",
+      "supportsContractVersions": [
+        "1.0",
+        "2.0"
+      ],
+      "upgradeHints": [
+        "Use contractVersion 2.0 to enable capability-based high-fidelity conversion.",
+        "Enable asset-registry-v1 to reduce payload duplication and improve media handling.",
+        "Enable raw-paint-effects-v1 to improve gradient/effect fidelity diagnostics.",
+        "Enable raw-text-runs to preserve advanced text styling and list structure."
+      ]
+    },
+    "dataIntegrity": {
+      "totalNodes": 5,
+      "textMissingRuns": 0,
+      "anyPaintPresent": false,
+      "designTokensCapabilityDeclared": false,
+      "textRunsCapabilityMismatch": false,
+      "paintCapabilityMismatch": false
+    },
+    "ir": {
+      "irVersion": "1.0",
+      "roots": [
+        {
+          "id": "chaos-root",
+          "kind": "stack",
+          "pattern": {
+            "kind": "text_list_column",
+            "repeatedCount": 3
+          },
+          "recipe": {
+            "id": "text_list_column"
+          },
+          "supportedV1": [
+            "text_stack"
+          ],
+          "confidence": {
+            "score": 0.86,
+            "band": "high",
+            "flags": [
+              "absolute_children"
+            ]
+          },
+          "source": {
+            "figmaType": null,
+            "type": "section",
+            "role": "section",
+            "semanticRole": "section",
+            "componentGuess": "section"
+          },
+          "layout": {
+            "mode": "flex",
+            "flexDirection": "column",
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "width": 1200,
+              "height": 400
+            },
+            "zIndex": null
+          },
+          "children": [
+            {
+              "id": "abs-1",
+              "kind": "text",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.49,
+                "band": "low",
+                "flags": [
+                  "absolute_positioning",
+                  "backend_reconstructed"
+                ],
+                "fallback": "raster_slice_candidate"
+              },
+              "source": {
+                "figmaType": null,
+                "type": "text",
+                "role": "text",
+                "semanticRole": "text",
+                "componentGuess": "text"
+              },
+              "layout": {
+                "mode": "absolute",
+                "flexDirection": null,
+                "bounds": {
+                  "x": 10,
+                  "y": 10,
+                  "width": 40,
+                  "height": 20
+                },
+                "zIndex": null
+              },
+              "textVariant": "body",
+              "textPreview": "New",
+              "children": []
+            },
+            {
+              "id": "abs-2",
+              "kind": "text",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.54,
+                "band": "medium",
+                "flags": [
+                  "absolute_positioning"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "text",
+                "role": "heading",
+                "semanticRole": "heading",
+                "componentGuess": "heading"
+              },
+              "layout": {
+                "mode": "absolute",
+                "flexDirection": null,
+                "bounds": {
+                  "x": 20,
+                  "y": 40,
+                  "width": 200,
+                  "height": 32
+                },
+                "zIndex": null
+              },
+              "textVariant": "heading",
+              "textPreview": "Overlay title",
+              "children": []
+            },
+            {
+              "id": "abs-3",
+              "kind": "text",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [],
+              "confidence": {
+                "score": 0.54,
+                "band": "medium",
+                "flags": [
+                  "absolute_positioning"
+                ]
+              },
+              "source": {
+                "figmaType": null,
+                "type": "text",
+                "role": "heading",
+                "semanticRole": "heading",
+                "componentGuess": "heading"
+              },
+              "layout": {
+                "mode": "absolute",
+                "flexDirection": null,
+                "bounds": {
+                  "x": 20,
+                  "y": 80,
+                  "width": 300,
+                  "height": 20
+                },
+                "zIndex": null
+              },
+              "textVariant": "heading",
+              "textPreview": "Subtitle",
+              "children": []
+            },
+            {
+              "id": "abs-4",
+              "kind": "button",
+              "pattern": {
+                "kind": "generic"
+              },
+              "recipe": {
+                "id": "flex_default"
+              },
+              "supportedV1": [
+                "buttons"
+              ],
+              "confidence": {
+                "score": 0.46,
+                "band": "low",
+                "flags": [
+                  "absolute_positioning"
+                ],
+                "fallback": "raster_slice_candidate"
+              },
+              "source": {
+                "figmaType": null,
+                "type": "text",
+                "role": "button",
+                "semanticRole": "button",
+                "componentGuess": "button"
+              },
+              "layout": {
+                "mode": "absolute",
+                "flexDirection": null,
+                "bounds": {
+                  "x": 20,
+                  "y": 120,
+                  "width": 100,
+                  "height": 20
+                },
+                "zIndex": null
+              },
+              "children": []
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "rootCount": 1,
+        "totalNodes": 5
+      }
+    },
+    "confidence": {
+      "bandCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "needsManualCount": 2,
+      "lowConfidenceRootCount": 0,
+      "lowConfidenceRoots": [],
+      "lowConfidenceNodes": [
+        {
+          "id": "abs-1",
+          "kind": "text",
+          "score": 0.49,
+          "flags": [
+            "absolute_positioning",
+            "backend_reconstructed"
+          ],
+          "patternKind": "generic"
+        },
+        {
+          "id": "abs-4",
+          "kind": "button",
+          "score": 0.46,
+          "flags": [
+            "absolute_positioning"
+          ],
+          "patternKind": "generic"
+        }
+      ],
+      "rasterSliceCandidateCount": 2,
+      "rasterSliceCandidateRootCount": 0,
+      "rasterSliceCandidateRootIds": []
+    },
+    "responsive": {
+      "mode": "single",
+      "frameCount": 1,
+      "frames": [
+        {
+          "id": "chaos-root",
+          "name": "Chaos Section",
+          "breakpoint": null,
+          "width": 1200
+        }
+      ]
+    },
+    "designTokens": {
+      "version": "1.0",
+      "colors": [],
+      "typography": [],
+      "source": "derived"
+    },
+    "paintFidelity": {
+      "nodesWithEffects": [],
+      "nodesWithGradientPaints": [],
+      "nodesWithAdvancedBlendModes": [],
+      "totals": {
+        "effects": 0,
+        "gradients": 0,
+        "advancedBlendModes": 0
+      }
+    },
+    "mapping": {
+      "absoluteLayoutChildCount": 4,
+      "nodesWithStrokeWeight": 0,
+      "nodesWithTypographyTextCase": 0,
+      "figmaVideoLayerCount": 0,
+      "imageScaleModeHistogram": {}
+    },
+    "assets": {
+      "uniqueAssetCount": 0,
+      "totalImageRefs": 0,
+      "dedupeReuseCount": 0,
+      "dedupeRatio": 0,
+      "estimatedPayloadBytes": 0,
+      "unresolvedRefCount": 0,
+      "unresolvedRefs": []
+    },
+    "conversionPlan": {
+      "version": "1.0",
+      "mode": "hybrid",
+      "pageId": "Raster Slice Fixture",
+      "pageType": "single_section",
+      "pageContext": {
+        "sectionCount": 1,
+        "pageWidth": 1200,
+        "hasHeader": false,
+        "hasFooter": false,
+        "heroSectionIndex": null,
+        "firstContentSectionIndex": 0,
+        "pricingCount": 0,
+        "faqCount": 0,
+        "formCount": 0,
+        "cardGridCount": 0,
+        "ctaCount": 0,
+        "sectionSummaries": [
+          {
+            "index": 0,
+            "sourceNodeId": "chaos-root",
+            "name": "Chaos Section",
+            "pageSectionType": "text_section",
+            "pageSectionConfidence": 0.55,
+            "strategy": "hybrid"
+          }
+        ]
+      },
+      "elementorProEnabled": false,
+      "globalFlags": {
+        "version": "1.0",
+        "stickyHeader": false,
+        "stickyHeaderSectionId": null,
+        "fullWidthHero": false,
+        "hasFooter": false,
+        "prominentFooterCta": false,
+        "elementorProRecommended": false,
+        "menuBehavior": "inline"
+      },
+      "visualQa": null,
+      "supportSummary": {
+        "supported": 0,
+        "hybrid": 1,
+        "manual_review": 0,
+        "unsupported": 0,
+        "total": 1
+      },
+      "summary": {
+        "editableCount": 0,
+        "svgFallbackCount": 0,
+        "pngFallbackCount": 0,
+        "hybridCount": 1,
+        "manualReviewCount": 0
+      },
+      "sections": [
+        {
+          "sourceNodeId": "chaos-root",
+          "elementorElementId": "394df04760b57773",
+          "name": "Chaos Section",
+          "sectionType": "text_list_column",
+          "pageSectionType": "text_section",
+          "pageSectionConfidence": 0.55,
+          "pageSectionAlternates": [
+            {
+              "sectionType": "hero",
+              "confidence": 0.4
+            },
+            {
+              "sectionType": "cta",
+              "confidence": 0.4
+            },
+            {
+              "sectionType": "generic",
+              "confidence": 0.4
+            }
+          ],
+          "strategy": "hybrid",
+          "confidence": 0.86,
+          "complexity": {
+            "hasVectors": false,
+            "hasGradient": false,
+            "hasEffects": false,
+            "hasOverlap": false,
+            "hasMask": false,
+            "hasAbsoluteChildren": true,
+            "hasRotation": false,
+            "hasBlur": false,
+            "messinessScore": 0.62
+          },
+          "fallbackAssetRef": "fallback_chaos_root",
+          "fallbackBgAssetRef": "fallback_bg_chaos_root",
+          "fallbackSvgAssetRef": null,
+          "fallbackFormat": "png",
+          "preserveEditableChildIds": [
+            "abs-1",
+            "abs-2",
+            "abs-3",
+            "abs-4"
+          ],
+          "reason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "classifier": null,
+          "pageContext": {
+            "sectionIndex": 0,
+            "totalSections": 1,
+            "position": "top",
+            "pageType": "single_section",
+            "isHeroZone": false,
+            "isFirstContent": true,
+            "isHeader": false,
+            "isFooter": false,
+            "pageWidth": 1200
+          },
+          "layoutPlan": {
+            "containerWidth": "boxed",
+            "maxWidth": 1200,
+            "contentMaxWidth": 300,
+            "direction": "column",
+            "justifyContent": "flex-start",
+            "alignItems": "flex-start",
+            "gap": 0,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "minHeight": null,
+            "flexWrap": null,
+            "columnRatios": []
+          },
+          "responsivePlan": {
+            "desktop": {},
+            "tablet": {},
+            "mobile": {}
+          },
+          "elementorWidget": "container",
+          "elementorWidgetEffective": "container",
+          "elementorWidgetRequiresPro": false,
+          "widgetPlan": {
+            "primaryWidget": "container",
+            "effectiveWidget": "container",
+            "renderMode": "free_composite",
+            "requiresPro": false,
+            "proEnabled": false,
+            "confidence": 0.55,
+            "reason": "hybrid composite with background asset + preserved children",
+            "alternates": [
+              {
+                "widget": "heading",
+                "effectiveWidget": "heading",
+                "requiresPro": false,
+                "confidence": 0.35
+              },
+              {
+                "widget": "text-editor",
+                "effectiveWidget": "text-editor",
+                "requiresPro": false,
+                "confidence": 0.35
+              }
+            ],
+            "widgetStack": [
+              "container",
+              "heading",
+              "text-editor",
+              "button"
+            ],
+            "proWidgetHint": null,
+            "proEvidenceReason": "free composite (no pro evidence)"
+          },
+          "support": "hybrid",
+          "supportReason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "componentCapability": {
+            "coverage": "supported",
+            "notes": "Heading + text-editor"
+          },
+          "visualQa": null,
+          "children": []
+        }
+      ],
+      "warnings": []
+    },
+    "documentSanity": {
+      "warnings": [],
+      "stats": {
+        "nodeCount": 5,
+        "maxDepth": 2
+      }
+    },
+    "warnings": [
+      "Legacy payload contract detected (1.0). Upgrade plugin to enable richer reconstruction.",
+      "Payload missing preferred capabilities: raw-geometry, raw-layout, raw-appearance, raw-paint-effects-v1, raw-text-runs, raw-component-metadata, asset-registry-v1",
+      "4 layer(s) use Figma absolute positioning in auto-layout; parents use position:relative and children use custom offsets — verify on all breakpoints.",
+      "2 subtree(s) flagged needs_manual (low confidence); nested regions may not match Figma flex intent.",
+      "Conversion plan: 1 hybrid section(s) (editable copy + fallback background).",
+      "Missing fallback raster for \"Chaos Section\" (hybrid); re-export with Full profile.",
+      "Hybrid \"Chaos Section\" is missing the text-hidden background PNG (fallback_bg_*); re-export from the latest plugin to avoid duplicated text on the published page."
+    ],
+    "rubric": {
+      "score": 4,
+      "maxScore": 4,
+      "pass": true,
+      "checks": [
+        {
+          "id": "document.content",
+          "pass": true,
+          "message": "Elementor document has root content"
+        },
+        {
+          "id": "document.sanity",
+          "pass": true,
+          "message": "Document passes sanity validation"
+        },
+        {
+          "id": "document.nodeCount",
+          "pass": true,
+          "message": "Tree has at least one node"
+        },
+        {
+          "id": "document.maxDepth",
+          "pass": true,
+          "message": "Tree depth is at least 1"
+        }
+      ]
+    },
+    "meta": {
+      "mode": "full",
+      "recommendation": {
+        "exportProfile": "full",
+        "diagnosticsMode": "full",
+        "estimatedCost": "low",
+        "reasons": [
+          "fidelity-gaps-detected"
+        ]
+      },
+      "designMessiness": {
+        "highMessyRegionCount": 3,
+        "mediumMessyRegionCount": 2,
+        "lowMessyRegionCount": 0,
+        "maxMessinessScore": 0.66,
+        "recommendation": "hybrid_or_perfect_match"
+      },
+      "assetStrategy": "upload",
+      "tokenStrategy": "global",
+      "applyKitGlobals": true
+    },
+    "manualReviewContract": {
+      "version": "1.0",
+      "generatedAt": "2026-05-27T10:31:10.027Z",
+      "plannerMode": "hybrid",
+      "requiresAttention": 0,
+      "counts": {
+        "total": 1,
+        "supported": 0,
+        "hybrid": 1,
+        "manual_review": 0,
+        "unsupported": 0,
+        "lowConfidence": 0,
+        "fallbackHeavy": 0
+      },
+      "supportSummary": {
+        "supported": 0,
+        "hybrid": 1,
+        "manual_review": 0,
+        "unsupported": 0,
+        "total": 1
+      },
+      "lowConfidenceSections": [],
+      "fallbackHeavySections": [],
+      "hybridSections": [
+        {
+          "sourceNodeId": "chaos-root",
+          "elementorElementId": "394df04760b57773",
+          "name": "Chaos Section",
+          "pageSectionType": "text_section",
+          "strategy": "hybrid",
+          "support": "hybrid",
+          "supportReason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "confidence": 0.86,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "supported",
+          "reason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "fallbackAssetRef": "fallback_chaos_root"
+        }
+      ],
+      "manualAdjustmentSections": [],
+      "unsupportedSections": [],
+      "supportedSections": [],
+      "sections": [
+        {
+          "sourceNodeId": "chaos-root",
+          "elementorElementId": "394df04760b57773",
+          "name": "Chaos Section",
+          "pageSectionType": "text_section",
+          "strategy": "hybrid",
+          "support": "hybrid",
+          "supportReason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "confidence": 0.86,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "supported",
+          "reason": "Absolute layout or overlap; hybrid reduces flex breakage.",
+          "fallbackAssetRef": "fallback_chaos_root"
+        }
+      ],
+      "exportReadiness": null,
+      "accessibility": null
+    }
+  }
+}

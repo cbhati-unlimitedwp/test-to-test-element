@@ -1,0 +1,12 @@
+{
+  "sourceItemCount": 1,
+  "rootFlexDirection": "row",
+  "rootJustifyContent": "space-between",
+  "rootGap": "24",
+  "flexDirectionMobile": "column",
+  "flexWrap": "wrap",
+  "childCount": 4,
+  "columnWidthPercents": [25, 25, 25, 25],
+  "diagnosticNodeCount": 5,
+  "diagnosticMaxDepth": 2
+}

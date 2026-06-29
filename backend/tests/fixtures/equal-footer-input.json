@@ -1,0 +1,97 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "golden-footer-row",
+      "name": "Footer",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 920, "height": 320 },
+      "styles": { "width": 920, "height": 320, "itemSpacing": 24 },
+      "raw": { "layout": { "layoutWrap": "NO_WRAP" } },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "gf-col1",
+          "name": "Col1",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 200, "height": 280 },
+          "styles": { "width": 200, "height": 280 },
+          "raw": { "layout": { "layoutPositioning": "AUTO" } },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col2",
+          "name": "Col2",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 216, "y": 0, "width": 200, "height": 95 },
+          "styles": { "width": 200, "height": 95 },
+          "raw": { "layout": { "layoutPositioning": "AUTO" } },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col3",
+          "name": "Col3",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 432, "y": 0, "width": 200, "height": 200 },
+          "styles": { "width": 200, "height": 200 },
+          "raw": { "layout": { "layoutPositioning": "AUTO" } },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "gf-col4",
+          "name": "Col4",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 648, "y": 0, "width": 200, "height": 140 },
+          "styles": { "width": 200, "height": 140 },
+          "raw": { "layout": { "layoutPositioning": "AUTO" } },
+          "semantic": {
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

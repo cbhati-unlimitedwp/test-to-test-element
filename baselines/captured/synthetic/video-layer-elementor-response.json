@@ -1,0 +1,704 @@
+{
+  "source": {
+    "exportedAt": "2026-05-11T00:00:00.000Z",
+    "itemCount": 1,
+    "contractVersion": "2.0",
+    "exportProfile": "full",
+    "hasFigmaScreenshot": false,
+    "capabilities": [],
+    "assetStrategy": "upload",
+    "tokenStrategy": "global"
+  },
+  "elementorDocument": {
+    "title": "Fixture",
+    "type": "page",
+    "version": "0.4",
+    "page_settings": [],
+    "content": [
+      {
+        "id": "f6cc44d8038f7f07",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "justify_content": "flex-start",
+          "align_items": "flex-start",
+          "gap": "0",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "background_background": "",
+          "background_color": ""
+        },
+        "elements": [
+          {
+            "id": "5ec206d92a288dfb",
+            "elType": "widget",
+            "widgetType": "video",
+            "isInner": true,
+            "settings": {
+              "video_type": "hosted",
+              "insert_url": "yes",
+              "external_url": {
+                "url": "",
+                "is_external": "",
+                "nofollow": ""
+              },
+              "autoplay": "",
+              "mute": "",
+              "loop": "",
+              "controls": "yes",
+              "show_image_overlay": "yes",
+              "image_overlay": {
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+                "id": "",
+                "alt": "Promo video"
+              },
+              "poster": {
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+                "id": "",
+                "alt": "Promo video"
+              },
+              "show_play_icon": "yes",
+              "width": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "max_width": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "height": 360
+            },
+            "elements": []
+          }
+        ]
+      }
+    ],
+    "figmaImport": {
+      "irVersion": "1.0",
+      "confidence": {
+        "bandCounts": {
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "needsManualCount": 0,
+        "lowConfidenceRootCount": 0,
+        "lowConfidenceRoots": [],
+        "rasterSliceCandidateCount": 0,
+        "rasterSliceCandidateRootCount": 0
+      },
+      "designTokens": {
+        "version": "1.0",
+        "source": "derived",
+        "colorCount": 0,
+        "typographyCount": 0,
+        "colors": [],
+        "typography": []
+      },
+      "conversionPlan": {
+        "version": "1.0",
+        "mode": "hybrid",
+        "pageType": "single_section",
+        "summary": {
+          "editableCount": 1,
+          "svgFallbackCount": 0,
+          "pngFallbackCount": 0,
+          "hybridCount": 0,
+          "manualReviewCount": 0
+        },
+        "sectionCount": 1,
+        "strategies": [
+          {
+            "sourceNodeId": "vid-layer-1",
+            "strategy": "editable_elementor",
+            "confidence": 0.64,
+            "sectionType": "images_and_video"
+          }
+        ],
+        "warningCount": 0
+      },
+      "plannerMode": "hybrid"
+    }
+  },
+  "resolvedSelection": [
+    {
+      "id": "vid-layer-1",
+      "name": "Promo video",
+      "type": "rectangle",
+      "role": "video",
+      "figmaType": "RECTANGLE",
+      "layout": "none",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 360
+      },
+      "styles": {
+        "width": 640,
+        "height": 360
+      },
+      "video": {
+        "videoHash": "fixture-hash-001",
+        "scaleMode": "FILL",
+        "poster": {
+          "format": "png",
+          "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+        }
+      },
+      "semantic": {
+        "role": "video",
+        "confidence": 0.9,
+        "hasVideoFill": true,
+        "hasImageFill": false,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "inferredFrom": [
+          "fixture"
+        ]
+      },
+      "raw": {
+        "paint": {
+          "fills": [
+            {
+              "type": "VIDEO",
+              "visible": true,
+              "scaleMode": "FILL",
+              "videoHash": "fixture-hash-001"
+            }
+          ]
+        }
+      },
+      "children": []
+    }
+  ],
+  "mediaUploadSelection": [
+    {
+      "id": "vid-layer-1",
+      "name": "Promo video",
+      "type": "rectangle",
+      "role": "video",
+      "figmaType": "RECTANGLE",
+      "layout": "none",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 360
+      },
+      "styles": {
+        "width": 640,
+        "height": 360
+      },
+      "video": {
+        "videoHash": "fixture-hash-001",
+        "scaleMode": "FILL",
+        "poster": {
+          "format": "png",
+          "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+        }
+      },
+      "semantic": {
+        "role": "video",
+        "confidence": 0.9,
+        "hasVideoFill": true,
+        "hasImageFill": false,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "inferredFrom": [
+          "fixture"
+        ]
+      },
+      "raw": {
+        "paint": {
+          "fills": [
+            {
+              "type": "VIDEO",
+              "visible": true,
+              "scaleMode": "FILL",
+              "videoHash": "fixture-hash-001"
+            }
+          ]
+        }
+      },
+      "children": []
+    }
+  ],
+  "diagnostics": {
+    "payloadValidation": {
+      "nodeCount": 1,
+      "maxDepth": 1,
+      "warnings": []
+    },
+    "reconstruction": {
+      "semanticReconciliations": 0,
+      "layoutInferences": 0,
+      "constraintLayoutInferences": 0,
+      "heroSplitNormalizations": 0,
+      "reorderedChildren": 0,
+      "sectionBandGroups": 0,
+      "columnGroups": 0,
+      "invisibleNodesSkipped": 0
+    },
+    "richText": {
+      "truncatedNodeCount": 0,
+      "truncatedNodes": []
+    },
+    "capabilities": {
+      "provided": [],
+      "exportProfile": "custom",
+      "reducedFidelityAreas": [
+        "paint-effects",
+        "rich-text-runs"
+      ],
+      "recommendedCapabilities": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "missingPreferred": [
+        "raw-geometry",
+        "raw-layout",
+        "raw-appearance",
+        "raw-paint-effects-v1",
+        "raw-text-runs",
+        "raw-component-metadata",
+        "asset-registry-v1"
+      ],
+      "contractVersion": "2.0",
+      "supportsContractVersions": [
+        "1.0",
+        "2.0"
+      ],
+      "upgradeHints": [
+        "Enable asset-registry-v1 to reduce payload duplication and improve media handling.",
+        "Enable raw-paint-effects-v1 to improve gradient/effect fidelity diagnostics.",
+        "Enable raw-text-runs to preserve advanced text styling and list structure."
+      ]
+    },
+    "dataIntegrity": {
+      "totalNodes": 1,
+      "textMissingRuns": 0,
+      "anyPaintPresent": true,
+      "designTokensCapabilityDeclared": false,
+      "textRunsCapabilityMismatch": false,
+      "paintCapabilityMismatch": false
+    },
+    "ir": {
+      "irVersion": "1.0",
+      "roots": [
+        {
+          "id": "vid-layer-1",
+          "kind": "video",
+          "pattern": {
+            "kind": "generic"
+          },
+          "recipe": {
+            "id": "flex_default"
+          },
+          "supportedV1": [
+            "images_and_video"
+          ],
+          "confidence": {
+            "score": 0.64,
+            "band": "medium"
+          },
+          "source": {
+            "figmaType": "RECTANGLE",
+            "type": "rectangle",
+            "role": "video",
+            "semanticRole": "video",
+            "componentGuess": "video"
+          },
+          "layout": {
+            "mode": "unknown",
+            "flexDirection": null,
+            "bounds": {
+              "x": 0,
+              "y": 0,
+              "width": 640,
+              "height": 360
+            },
+            "zIndex": null
+          },
+          "children": []
+        }
+      ],
+      "stats": {
+        "rootCount": 1,
+        "totalNodes": 1
+      }
+    },
+    "confidence": {
+      "bandCounts": {
+        "high": 0,
+        "medium": 1,
+        "low": 0
+      },
+      "needsManualCount": 0,
+      "lowConfidenceRootCount": 0,
+      "lowConfidenceRoots": [],
+      "lowConfidenceNodes": [],
+      "rasterSliceCandidateCount": 0,
+      "rasterSliceCandidateRootCount": 0,
+      "rasterSliceCandidateRootIds": []
+    },
+    "responsive": {
+      "mode": "single",
+      "frameCount": 1,
+      "frames": [
+        {
+          "id": "vid-layer-1",
+          "name": "Promo video",
+          "breakpoint": null,
+          "width": 640
+        }
+      ]
+    },
+    "designTokens": {
+      "version": "1.0",
+      "colors": [],
+      "typography": [],
+      "source": "derived"
+    },
+    "paintFidelity": {
+      "nodesWithEffects": [],
+      "nodesWithGradientPaints": [],
+      "nodesWithAdvancedBlendModes": [],
+      "totals": {
+        "effects": 0,
+        "gradients": 0,
+        "advancedBlendModes": 0
+      }
+    },
+    "mapping": {
+      "absoluteLayoutChildCount": 0,
+      "nodesWithStrokeWeight": 0,
+      "nodesWithTypographyTextCase": 0,
+      "figmaVideoLayerCount": 1,
+      "imageScaleModeHistogram": {}
+    },
+    "assets": {
+      "uniqueAssetCount": 0,
+      "totalImageRefs": 0,
+      "dedupeReuseCount": 0,
+      "dedupeRatio": 0,
+      "estimatedPayloadBytes": 0,
+      "unresolvedRefCount": 0,
+      "unresolvedRefs": []
+    },
+    "conversionPlan": {
+      "version": "1.0",
+      "mode": "hybrid",
+      "pageId": "Fixture",
+      "pageType": "single_section",
+      "pageContext": {
+        "sectionCount": 1,
+        "pageWidth": 640,
+        "hasHeader": false,
+        "hasFooter": false,
+        "heroSectionIndex": null,
+        "firstContentSectionIndex": 0,
+        "pricingCount": 0,
+        "faqCount": 0,
+        "formCount": 0,
+        "cardGridCount": 0,
+        "ctaCount": 0,
+        "sectionSummaries": [
+          {
+            "index": 0,
+            "sourceNodeId": "vid-layer-1",
+            "name": "Promo video",
+            "pageSectionType": "video_section",
+            "pageSectionConfidence": 0.85,
+            "strategy": "editable_elementor"
+          }
+        ]
+      },
+      "elementorProEnabled": false,
+      "globalFlags": {
+        "version": "1.0",
+        "stickyHeader": false,
+        "stickyHeaderSectionId": null,
+        "fullWidthHero": false,
+        "hasFooter": false,
+        "prominentFooterCta": false,
+        "elementorProRecommended": false,
+        "menuBehavior": "inline"
+      },
+      "visualQa": null,
+      "supportSummary": {
+        "supported": 1,
+        "hybrid": 0,
+        "manual_review": 0,
+        "unsupported": 0,
+        "total": 1
+      },
+      "summary": {
+        "editableCount": 1,
+        "svgFallbackCount": 0,
+        "pngFallbackCount": 0,
+        "hybridCount": 0,
+        "manualReviewCount": 0
+      },
+      "sections": [
+        {
+          "sourceNodeId": "vid-layer-1",
+          "elementorElementId": "5ec206d92a288dfb",
+          "name": "Promo video",
+          "sectionType": "images_and_video",
+          "pageSectionType": "video_section",
+          "pageSectionConfidence": 0.85,
+          "pageSectionAlternates": [
+            {
+              "sectionType": "generic",
+              "confidence": 0.4
+            }
+          ],
+          "strategy": "editable_elementor",
+          "confidence": 0.64,
+          "complexity": {
+            "hasVectors": false,
+            "hasGradient": false,
+            "hasEffects": false,
+            "hasOverlap": false,
+            "hasMask": false,
+            "hasAbsoluteChildren": false,
+            "hasRotation": false,
+            "hasBlur": false,
+            "messinessScore": 0.42
+          },
+          "fallbackAssetRef": null,
+          "fallbackBgAssetRef": null,
+          "fallbackSvgAssetRef": null,
+          "fallbackFormat": null,
+          "preserveEditableChildIds": [
+            "vid-layer-1"
+          ],
+          "reason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "classifier": null,
+          "pageContext": {
+            "sectionIndex": 0,
+            "totalSections": 1,
+            "position": "top",
+            "pageType": "single_section",
+            "isHeroZone": false,
+            "isFirstContent": true,
+            "isHeader": false,
+            "isFooter": false,
+            "pageWidth": 640
+          },
+          "layoutPlan": {
+            "containerWidth": "boxed",
+            "maxWidth": 640,
+            "contentMaxWidth": null,
+            "direction": "column",
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "gap": 0,
+            "padding": {
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "minHeight": null,
+            "flexWrap": null,
+            "columnRatios": []
+          },
+          "responsivePlan": {
+            "desktop": {},
+            "tablet": {},
+            "mobile": {}
+          },
+          "elementorWidget": "container",
+          "elementorWidgetEffective": "container",
+          "elementorWidgetRequiresPro": false,
+          "widgetPlan": {
+            "primaryWidget": "container",
+            "effectiveWidget": "container",
+            "renderMode": "free_composite",
+            "requiresPro": false,
+            "proEnabled": false,
+            "confidence": 0.85,
+            "reason": "video_section → container (free_composite; free composite (no pro evidence))",
+            "alternates": [
+              {
+                "widget": "video",
+                "effectiveWidget": "video",
+                "requiresPro": false,
+                "confidence": 0.35
+              },
+              {
+                "widget": "heading",
+                "effectiveWidget": "heading",
+                "requiresPro": false,
+                "confidence": 0.35
+              },
+              {
+                "widget": "text-editor",
+                "effectiveWidget": "text-editor",
+                "requiresPro": false,
+                "confidence": 0.35
+              }
+            ],
+            "widgetStack": [
+              "container"
+            ],
+            "proWidgetHint": null,
+            "proEvidenceReason": "free composite (no pro evidence)"
+          },
+          "support": "supported",
+          "supportReason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "componentCapability": {
+            "coverage": "manual_review",
+            "notes": "Video embed; verify poster + URL"
+          },
+          "visualQa": null,
+          "children": []
+        }
+      ],
+      "warnings": []
+    },
+    "documentSanity": {
+      "warnings": [],
+      "stats": {
+        "nodeCount": 2,
+        "maxDepth": 2
+      }
+    },
+    "warnings": [
+      "Payload missing preferred capabilities: raw-geometry, raw-layout, raw-appearance, raw-paint-effects-v1, raw-text-runs, raw-component-metadata, asset-registry-v1",
+      "1 video layer(s) map to Elementor self-hosted video with a PNG poster only — set the MP4/WebM URL in the widget (Figma does not expose video bytes to plugins)."
+    ],
+    "rubric": {
+      "score": 4,
+      "maxScore": 4,
+      "pass": true,
+      "checks": [
+        {
+          "id": "document.content",
+          "pass": true,
+          "message": "Elementor document has root content"
+        },
+        {
+          "id": "document.sanity",
+          "pass": true,
+          "message": "Document passes sanity validation"
+        },
+        {
+          "id": "document.nodeCount",
+          "pass": true,
+          "message": "Tree has at least one node"
+        },
+        {
+          "id": "document.maxDepth",
+          "pass": true,
+          "message": "Tree depth is at least 1"
+        }
+      ]
+    },
+    "meta": {
+      "mode": "full",
+      "recommendation": {
+        "exportProfile": "full",
+        "diagnosticsMode": "full",
+        "estimatedCost": "low",
+        "reasons": [
+          "fidelity-gaps-detected"
+        ]
+      },
+      "designMessiness": {
+        "highMessyRegionCount": 0,
+        "mediumMessyRegionCount": 1,
+        "lowMessyRegionCount": 0,
+        "maxMessinessScore": 0.42,
+        "recommendation": "hybrid_default"
+      },
+      "assetStrategy": "upload",
+      "tokenStrategy": "global",
+      "applyKitGlobals": true
+    },
+    "manualReviewContract": {
+      "version": "1.0",
+      "generatedAt": "2026-05-27T10:31:10.078Z",
+      "plannerMode": "hybrid",
+      "requiresAttention": 0,
+      "counts": {
+        "total": 1,
+        "supported": 1,
+        "hybrid": 0,
+        "manual_review": 0,
+        "unsupported": 0,
+        "lowConfidence": 0,
+        "fallbackHeavy": 0
+      },
+      "supportSummary": {
+        "supported": 1,
+        "hybrid": 0,
+        "manual_review": 0,
+        "unsupported": 0,
+        "total": 1
+      },
+      "lowConfidenceSections": [],
+      "fallbackHeavySections": [],
+      "hybridSections": [],
+      "manualAdjustmentSections": [],
+      "unsupportedSections": [],
+      "supportedSections": [
+        {
+          "sourceNodeId": "vid-layer-1",
+          "elementorElementId": "5ec206d92a288dfb",
+          "name": "Promo video",
+          "pageSectionType": "video_section",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "confidence": 0.64,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "manual_review",
+          "reason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "fallbackAssetRef": null
+        }
+      ],
+      "sections": [
+        {
+          "sourceNodeId": "vid-layer-1",
+          "elementorElementId": "5ec206d92a288dfb",
+          "name": "Promo video",
+          "pageSectionType": "video_section",
+          "strategy": "editable_elementor",
+          "support": "supported",
+          "supportReason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "confidence": 0.64,
+          "visualScore": null,
+          "primaryWidget": "container",
+          "effectiveWidget": "container",
+          "requiresPro": false,
+          "componentCoverage": "manual_review",
+          "reason": "Structured content maps to editable widgets; prefer full Elementor tree.",
+          "fallbackAssetRef": null
+        }
+      ],
+      "exportReadiness": null,
+      "accessibility": null
+    }
+  }
+}

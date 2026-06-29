@@ -1,0 +1,78 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "cards-row-root",
+      "name": "Card grid row",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 360 },
+      "styles": { "width": 1200, "height": 360, "itemSpacing": 24 },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "card-a",
+          "name": "Card A",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 40, "y": 20, "width": 320, "height": 320 },
+          "styles": { "width": 320, "height": 320, "backgroundColor": "#ffffffff", "borderRadius": 12 },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "card-b",
+          "name": "Card B",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 430, "y": 25, "width": 325, "height": 325 },
+          "styles": { "width": 325, "height": 325, "backgroundColor": "#ffffffff", "borderRadius": 12 },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "card-c",
+          "name": "Card C",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 820, "y": 30, "width": 318, "height": 318 },
+          "styles": { "width": 318, "height": 318, "backgroundColor": "#ffffffff", "borderRadius": 12 },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

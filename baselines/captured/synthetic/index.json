@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-05-27T10:31:10.083Z",
+  "entries": [
+    {
+      "slug": "card-grid-row",
+      "fixture": "card-grid-row-input.json",
+      "output": "synthetic/card-grid-row-elementor-response.json",
+      "fingerprint": "synthetic/card-grid-row-fingerprint.json",
+      "pattern": "repeated_cards_row",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "client-arbitrary-layout",
+      "fixture": "client-arbitrary-layout-input.json",
+      "output": "synthetic/client-arbitrary-layout-elementor-response.json",
+      "fingerprint": "synthetic/client-arbitrary-layout-fingerprint.json",
+      "pattern": "equal_columns_row",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "equal-footer",
+      "fixture": "equal-footer-input.json",
+      "output": "synthetic/equal-footer-elementor-response.json",
+      "fingerprint": "synthetic/equal-footer-fingerprint.json",
+      "pattern": "equal_columns_row",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "header-mixed-row",
+      "fixture": "header-mixed-row-input.json",
+      "output": "synthetic/header-mixed-row-elementor-response.json",
+      "fingerprint": "synthetic/header-mixed-row-fingerprint.json",
+      "pattern": "header_mixed_row",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "hero-media-text-split",
+      "fixture": "hero-media-text-split-input.json",
+      "output": "synthetic/hero-media-text-split-elementor-response.json",
+      "fingerprint": "synthetic/hero-media-text-split-fingerprint.json",
+      "pattern": "media_text_split",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "logo-strip-row",
+      "fixture": "logo-strip-row-input.json",
+      "output": "synthetic/logo-strip-row-elementor-response.json",
+      "fingerprint": "synthetic/logo-strip-row-fingerprint.json",
+      "pattern": "logo_strip",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "multi-breakpoint-gap",
+      "fixture": "multi-breakpoint-gap-input.json",
+      "output": "synthetic/multi-breakpoint-gap-elementor-response.json",
+      "fingerprint": "synthetic/multi-breakpoint-gap-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "multi_frame_v1"
+    },
+    {
+      "slug": "multi-breakpoint-three-frame",
+      "fixture": "multi-breakpoint-three-frame-input.json",
+      "output": "synthetic/multi-breakpoint-three-frame-elementor-response.json",
+      "fingerprint": "synthetic/multi-breakpoint-three-frame-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "multi_frame_v1"
+    },
+    {
+      "slug": "multi-breakpoint-visibility",
+      "fixture": "multi-breakpoint-visibility-input.json",
+      "output": "synthetic/multi-breakpoint-visibility-elementor-response.json",
+      "fingerprint": "synthetic/multi-breakpoint-visibility-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "multi_frame_v1"
+    },
+    {
+      "slug": "nested-mobile-only-frame",
+      "fixture": "nested-mobile-only-frame-input.json",
+      "output": "synthetic/nested-mobile-only-frame-elementor-response.json",
+      "fingerprint": "synthetic/nested-mobile-only-frame-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "multi_frame_v1"
+    },
+    {
+      "slug": "raster-slice-candidate",
+      "fixture": "raster-slice-candidate-input.json",
+      "output": "synthetic/raster-slice-candidate-elementor-response.json",
+      "fingerprint": "synthetic/raster-slice-candidate-fingerprint.json",
+      "pattern": "text_list_column",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "shadow-card",
+      "fixture": "shadow-card-input.json",
+      "output": "synthetic/shadow-card-elementor-response.json",
+      "fingerprint": "synthetic/shadow-card-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "simple-faq",
+      "fixture": "simple-faq-input.json",
+      "output": "synthetic/simple-faq-elementor-response.json",
+      "fingerprint": "synthetic/simple-faq-fingerprint.json",
+      "pattern": "simple_faq",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "simple-heading",
+      "fixture": "simple-heading-input.json",
+      "output": "synthetic/simple-heading-elementor-response.json",
+      "fingerprint": "synthetic/simple-heading-fingerprint.json",
+      "pattern": "single_heading_row",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "stacked-content",
+      "fixture": "stacked-content-input.json",
+      "output": "synthetic/stacked-content-elementor-response.json",
+      "fingerprint": "synthetic/stacked-content-fingerprint.json",
+      "pattern": "text_cluster",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "stacked-sections",
+      "fixture": "stacked-sections-input.json",
+      "output": "synthetic/stacked-sections-elementor-response.json",
+      "fingerprint": "synthetic/stacked-sections-fingerprint.json",
+      "pattern": "stacked_sections",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "text-list-column",
+      "fixture": "text-list-column-input.json",
+      "output": "synthetic/text-list-column-elementor-response.json",
+      "fingerprint": "synthetic/text-list-column-fingerprint.json",
+      "pattern": "text_list_column",
+      "responsiveMode": "single"
+    },
+    {
+      "slug": "video-layer",
+      "fixture": "video-layer-input.json",
+      "output": "synthetic/video-layer-elementor-response.json",
+      "fingerprint": "synthetic/video-layer-fingerprint.json",
+      "pattern": "generic",
+      "responsiveMode": "single"
+    }
+  ]
+}

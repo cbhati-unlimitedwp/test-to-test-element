@@ -1,0 +1,8 @@
+{
+  "datasetSlug": "figma-export-services-v1",
+  "label": "Services hero split — 40/60 text+media split with bullet list",
+  "tier": "smoke",
+  "baselineVisualScore": 0.606,
+  "minVisualScore": 0.55,
+  "notes": "First regression case. Two stacked rows with text + media split. Bullet icon-list must render with markers. Image columns must render as background-cover containers with full row height."
+}

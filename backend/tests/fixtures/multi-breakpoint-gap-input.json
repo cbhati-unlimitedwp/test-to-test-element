@@ -1,0 +1,154 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "contractVersion": "2.0",
+  "capabilities": ["responsive-frames-v1"],
+  "selection": [
+    {
+      "id": "desktop-root",
+      "name": "Desktop",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "desktop",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 400 },
+      "styles": { "width": 1200, "height": 400 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "cards-row",
+          "name": "Cards",
+          "type": "frame",
+          "role": "section",
+          "layout": "horizontal",
+          "bounds": { "x": 0, "y": 0, "width": 1200, "height": 300 },
+          "styles": { "width": 1200, "height": 300, "itemSpacing": 32 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "card-a",
+              "name": "Card A",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 0, "width": 720, "height": 280 },
+              "styles": { "width": 720, "height": 280 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "title-a",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Card A",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 200, "height": 32 },
+                  "styles": { "fontSize": 24 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "card-b",
+              "name": "Card B",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 744, "y": 0, "width": 360, "height": 280 },
+              "styles": { "width": 360, "height": 280 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "title-b",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Card B",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 200, "height": 32 },
+                  "styles": { "fontSize": 24 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-root",
+      "name": "Mobile",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "mobile",
+      "bounds": { "x": 0, "y": 0, "width": 375, "height": 700 },
+      "styles": { "width": 375, "height": 700 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "cards-col",
+          "name": "Cards",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 375, "height": 600 },
+          "styles": { "width": 375, "height": 600, "itemSpacing": 12 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "m-card-a",
+              "name": "Card A",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 0, "width": 343, "height": 200 },
+              "styles": { "width": 343, "height": 200 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "m-title-a",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Card A",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 200, "height": 32 },
+                  "styles": { "fontSize": 20 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "m-card-b",
+              "name": "Card B",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 220, "width": 343, "height": 200 },
+              "styles": { "width": 343, "height": 200 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "m-title-b",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Card B",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 200, "height": 32 },
+                  "styles": { "fontSize": 20 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

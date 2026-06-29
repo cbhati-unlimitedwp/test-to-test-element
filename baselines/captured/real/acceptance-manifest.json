@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "description": "Acceptance slugs for real baselines and datasets. Replace reference-* rows with client captures using capture-real-baseline.cjs.",
+  "entries": [
+    {
+      "slug": "reference-simple-heading",
+      "label": "simple",
+      "source": "reference-fixture",
+      "capturedAt": "2026-05-19T12:50:29.948Z",
+      "minVisualScore": 0.8,
+      "requireQaWhenScreenshotsPresent": true,
+      "acceptPlaceholderScreenshots": true,
+      "datasetDirectory": "backend/dataset/reference-simple-heading"
+    },
+    {
+      "slug": "reference-hero-split",
+      "label": "hero",
+      "source": "reference-fixture",
+      "capturedAt": "2026-05-19T12:50:29.967Z",
+      "minVisualScore": 0.8,
+      "requireQaWhenScreenshotsPresent": true,
+      "acceptPlaceholderScreenshots": true,
+      "datasetDirectory": "backend/dataset/reference-hero-split"
+    },
+    {
+      "slug": "reference-messy-absolute",
+      "label": "messy-client",
+      "source": "reference-fixture",
+      "capturedAt": "2026-05-19T12:50:29.987Z",
+      "minVisualScore": 0.8,
+      "requireQaWhenScreenshotsPresent": true,
+      "acceptPlaceholderScreenshots": true,
+      "datasetDirectory": "backend/dataset/reference-messy-absolute"
+    },
+    {
+      "slug": "reference-stacked-sections",
+      "label": "complex",
+      "source": "reference-fixture",
+      "capturedAt": "2026-05-19T12:50:30.003Z",
+      "minVisualScore": 0.8,
+      "requireQaWhenScreenshotsPresent": true,
+      "acceptPlaceholderScreenshots": true,
+      "datasetDirectory": "backend/dataset/reference-stacked-sections"
+    },
+    {
+      "slug": "demo-client-hero",
+      "label": "demo-pipeline-exercise",
+      "source": "demo-fixture-exercise",
+      "capturedAt": "2026-05-20T06:16:16.192Z",
+      "minVisualScore": 0.8,
+      "requireQaWhenScreenshotsPresent": true,
+      "note": "NOT real client proof — exercises tooling only"
+    }
+  ]
+}

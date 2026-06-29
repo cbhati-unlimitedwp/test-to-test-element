@@ -1,0 +1,28 @@
+{
+  "sourceItemCount": 1,
+  "documentNodeCount": 4,
+  "documentMaxDepth": 2,
+  "responsiveMode": "single",
+  "rootPatternKind": "stacked_sections",
+  "rootRecipe": "[object Object]",
+  "supportedV1": true,
+  "widgetTypes": {
+    "heading": 1
+  },
+  "containerCount": 3,
+  "hideMobileCount": 0,
+  "hideDesktopCount": 0,
+  "flexDirectionMobileColumnCount": 0,
+  "warningCount": 2,
+  "plannerMode": "hybrid",
+  "planSectionCount": 1,
+  "planEditableCount": 4,
+  "planHybridCount": 0,
+  "planPngFallbackCount": 0,
+  "planManualReviewCount": 0,
+  "confidenceBandCounts": {
+    "high": 4,
+    "medium": 1,
+    "low": 0
+  }
+}

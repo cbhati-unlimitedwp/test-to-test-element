@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Figma to Elementor</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f1ea;
+        --surface: #fffaf4;
+        --surface-strong: #fff;
+        --text: #1c1b19;
+        --muted: #6d675e;
+        --accent: #bc5a45;
+        --accent-strong: #9c4534;
+        --border: #e5d8ca;
+        --success: #1f7a4c;
+        --error: #b02a37;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        overflow-x: hidden;
+        max-width: 100%;
+      }
+
+      body {
+        margin: 0;
+        padding: 20px;
+        max-width: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+        background: radial-gradient(circle at top, #fffaf4 0%, #f2e9de 100%);
+        color: var(--text);
+        font: 13px/1.5 Georgia, "Times New Roman", serif;
+      }
+
+      .panel {
+        display: grid;
+        gap: 14px;
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .card {
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: hidden;
+        padding: 16px;
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        box-shadow: 0 18px 40px rgba(85, 52, 32, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 20px;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      label {
+        display: grid;
+        gap: 6px;
+        font-weight: 600;
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      input {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: var(--surface-strong);
+        color: var(--text);
+      }
+
+      .checkbox-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+      }
+
+      .checkbox-row input {
+        width: auto;
+        margin: 0;
+      }
+
+      fieldset.wp-options {
+        margin: 0;
+        min-width: 0;
+        max-width: 100%;
+        padding: 10px 12px 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.5);
+      }
+
+      fieldset.wp-options legend {
+        padding: 0 6px;
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      .wp-dependent.is-disabled {
+        opacity: 0.45;
+        pointer-events: none;
+      }
+
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 12px 16px;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+        transition: transform 160ms ease, background 160ms ease;
+      }
+
+      button.primary {
+        background: var(--accent);
+        color: #fff;
+      }
+
+      button.secondary {
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+
+      button:hover {
+        transform: translateY(-1px);
+      }
+
+      .actions {
+        display: grid;
+        gap: 10px;
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .status {
+        min-height: 24px;
+        font-weight: 600;
+      }
+
+      .status.success {
+        color: var(--success);
+      }
+
+      .status.error {
+        color: var(--error);
+      }
+
+      .status.warning {
+        color: #9a6b18;
+      }
+
+      .meta {
+        font-size: 12px;
+        color: var(--muted);
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .warning-panel {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #7a4f12;
+      }
+
+      .warning-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .recommendation-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        margin-top: 6px;
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .warning-toggle {
+        margin: 0;
+        border: 0;
+        background: transparent;
+        color: #7a4f12;
+        text-decoration: underline;
+        padding: 0;
+        cursor: pointer;
+        font: inherit;
+      }
+
+      .warning-list {
+        margin: 6px 0 0;
+        padding-left: 18px;
+      }
+
+      .diag-summary {
+        margin-top: 6px;
+        padding: 8px 10px;
+        border: 1px dashed var(--border);
+        border-radius: 8px;
+        background: rgba(255, 250, 244, 0.6);
+        color: var(--muted);
+        font-size: 12px;
+        border-left: 3px solid transparent;
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .diag-summary.diag-summary--impact-low {
+        border-left-color: #2d8a5c;
+      }
+
+      .diag-summary.diag-summary--impact-medium {
+        border-left-color: #c47f1a;
+      }
+
+      .diag-summary.diag-summary--impact-high {
+        border-left-color: #b02a37;
+      }
+
+      .impact-pill {
+        display: inline-block;
+        margin-left: 4px;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        vertical-align: baseline;
+      }
+
+      .impact-pill.impact-low {
+        background: rgba(45, 138, 92, 0.14);
+        color: #1f6b47;
+      }
+
+      .impact-pill.impact-medium {
+        background: rgba(196, 127, 26, 0.16);
+        color: #8a5a12;
+      }
+
+      .impact-pill.impact-high {
+        background: rgba(176, 42, 55, 0.12);
+        color: #8f222d;
+      }
+
+      .diag-summary.diag-summary--confidence-low {
+        border-left-color: #b02a37;
+      }
+
+      .confidence-pill {
+        display: inline-block;
+        margin: 0 2px;
+        padding: 1px 7px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 600;
+      }
+
+      .confidence-pill.confidence-high {
+        background: rgba(45, 138, 92, 0.14);
+        color: #1f6b47;
+      }
+
+      .confidence-pill.confidence-medium {
+        background: rgba(196, 127, 26, 0.16);
+        color: #8a5a12;
+      }
+
+      .confidence-pill.confidence-low {
+        background: rgba(176, 42, 55, 0.12);
+        color: #8f222d;
+      }
+
+      pre {
+        margin: 0;
+        min-width: 0;
+        max-width: 100%;
+        max-height: 220px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 12px;
+        border-radius: 10px;
+        background: #201a17;
+        color: #f6efe7;
+        font-size: 11px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="panel">
+      <div class="card">
+        <h1>Figma to Elementor</h1>
+        <p>Export the current selection as normalized design JSON and publish a WordPress page.</p>
+      </div>
+
+      <div class="card">
+        <label>
+          Backend API URL
+          <input id="backendUrl" type="text" value="http://localhost:3000/convert" />
+        </label>
+        <label>
+          WordPress site URL
+          <input id="wordpressUrl" type="text" placeholder="https://example.com" />
+        </label>
+        <label>
+          WordPress username
+          <input id="wordpressUsername" type="text" placeholder="admin" />
+        </label>
+        <label>
+          Application password
+          <input id="wordpressPassword" type="password" placeholder="xxxx xxxx xxxx xxxx" />
+        </label>
+        <label>
+          Page title
+          <input id="pageTitle" type="text" value="Figma Export" />
+        </label>
+        <fieldset class="wp-options" id="wordpressOptions">
+          <legend>WordPress publish</legend>
+          <label class="checkbox-row">
+            <input id="publishToWordPress" type="checkbox" />
+            Publish to WordPress
+          </label>
+          <label class="checkbox-row wp-dependent" id="applyKitTokensRow">
+            <input id="applyKitTokens" type="checkbox" />
+            Apply design tokens to Elementor Site Settings
+          </label>
+          <p class="meta wp-dependent" id="applyKitTokensHint" style="margin: 4px 0 0 22px">
+            Merges Figma colors/fonts into the active kit (requires Publish above). Page CSS variables are always added on convert.
+          </p>
+        </fieldset>
+        <fieldset class="wp-options" id="figmaIdentityOptions">
+          <legend>Design identity (multi-design safe)</legend>
+          <label>
+            Project slug
+            <input id="projectSlug" type="text" placeholder="acme" value="default" />
+          </label>
+          <label>
+            Design slug
+            <input id="designSlug" type="text" placeholder="landing-v3" />
+          </label>
+          <label>
+            Page slug
+            <input id="pageSlug" type="text" placeholder="home" />
+          </label>
+          <p class="meta" style="margin-top: 2px; max-width: 36em">
+            Used to isolate templates and nav menus per design so different client imports never overwrite each other.
+            Templates are named <code>figma-{project}-{design}-header</code> / <code>-footer</code>.
+          </p>
+          <label>
+            Export type
+            <select id="exportType">
+              <option value="page" selected>Page (creates a WP page; lifts any header/footer into templates)</option>
+              <option value="header">Header only (creates Theme Builder header template, no page)</option>
+              <option value="footer">Footer only (creates Theme Builder footer template, no page)</option>
+            </select>
+          </label>
+          <label>
+            Header / Footer template mode
+            <select id="headerFooterMode">
+              <option value="smart_auto" selected>Smart auto (reuse if found, create otherwise)</option>
+              <option value="create_new_templates">Create new (version on conflict)</option>
+              <option value="reuse_existing_templates">Reuse existing (skip if missing)</option>
+              <option value="replace_existing_templates">Replace existing (overwrite content)</option>
+              <option value="skip_header_footer">Skip — keep header/footer inline in page</option>
+            </select>
+          </label>
+          <label class="checkbox-row">
+            <input id="applyTemplatesGlobally" type="checkbox" />
+            Apply templates globally
+          </label>
+          <p class="meta" style="margin-top: 2px; max-width: 36em">
+            <strong>Off</strong> (default) — templates are created as passive saved blocks; only this page is bound to them.
+            <strong>On</strong> — templates render automatically based on the scope below.
+            <strong>Recommended:</strong> keep this off until you've validated 20–25 designs.
+          </p>
+          <label>
+            Global scope (when applying globally)
+            <select id="globalScope">
+              <option value="this-page" selected>This page only</option>
+              <option value="site">Entire site (overrides previous global header/footer)</option>
+            </select>
+          </label>
+        </fieldset>
+        <label class="checkbox-row">
+          <input id="saveDataset" type="checkbox" />
+          Save conversion dataset on backend
+        </label>
+        <label>
+          Dataset slug
+          <input id="datasetSlug" type="text" placeholder="minimally-invasive" />
+        </label>
+        <p class="meta" style="margin-top: 2px; max-width: 36em">
+          When <strong>Save conversion dataset</strong> is enabled, the backend writes <code>backend/dataset/&lt;slug&gt;/</code> (payload, plan, Elementor JSON, Figma screenshot).
+          Drop <code>wordpress-screenshot.png</code> into that folder, then run <code>npm run qa-dataset</code> in <code>backend/</code>.
+        </p>
+        <label>
+          Planner mode
+          <select id="plannerMode">
+            <option value="hybrid" selected>Hybrid (default — best for varied client files)</option>
+            <option value="editable">Editable (more widgets; clean auto-layout only)</option>
+            <option value="perfect_match">Perfect match (more PNG/SVG fallbacks)</option>
+          </select>
+        </label>
+        <p class="meta" style="margin-top: 2px; max-width: 36em">
+          Layer names do not need to match a template. Hybrid uses geometry + confidence when client files differ.
+        </p>
+        <label class="checkbox-row">
+          <input id="autoWordpressScreenshot" type="checkbox" />
+          Auto WordPress screenshot (for dataset / QA — install Playwright on backend server)
+        </label>
+        <p class="meta" style="margin-top: 2px; max-width: 36em">
+          When enabled with <strong>Publish to WordPress</strong>, the server captures a full-page PNG after publishing (requires the <code>playwright</code> package and browser install on the backend host).
+        </p>
+      </div>
+
+      <div class="card actions">
+        <button id="exportButton" class="primary">Export Selection</button>
+        <button id="closeButton" class="secondary">Close</button>
+        <div id="selectionState" class="meta">Checking selection…</div>
+        <div id="status" class="status"></div>
+        <div id="diagSummary" class="diag-summary" hidden></div>
+        <div id="recommendationActions" class="recommendation-actions" hidden>
+          <button id="applyRecommendation" class="warning-toggle" type="button">Apply recommended mode</button>
+        </div>
+        <div id="warningPanel" class="warning-panel" hidden>
+          <div class="warning-actions">
+            <button id="warningToggle" class="warning-toggle" type="button">View warning details</button>
+            <button id="warningCopy" class="warning-toggle" type="button">Copy warnings</button>
+            <button id="warningDownload" class="warning-toggle" type="button">Download diagnostics JSON</button>
+          </div>
+          <ul id="warningList" class="warning-list" hidden></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <pre id="result">{}</pre>
+      </div>
+    </div>
+
+    <script>
+      const backendUrl = document.getElementById("backendUrl");
+      const wordpressUrl = document.getElementById("wordpressUrl");
+      const wordpressUsername = document.getElementById("wordpressUsername");
+      const wordpressPassword = document.getElementById("wordpressPassword");
+      const pageTitle = document.getElementById("pageTitle");
+      const publishToWordPress = document.getElementById("publishToWordPress");
+      const applyKitTokens = document.getElementById("applyKitTokens");
+      const projectSlug = document.getElementById("projectSlug");
+      const designSlug = document.getElementById("designSlug");
+      const pageSlugEl = document.getElementById("pageSlug");
+      const exportType = document.getElementById("exportType");
+      const headerFooterMode = document.getElementById("headerFooterMode");
+      const applyTemplatesGlobally = document.getElementById("applyTemplatesGlobally");
+      const globalScope = document.getElementById("globalScope");
+      const saveDataset = document.getElementById("saveDataset");
+      const datasetSlug = document.getElementById("datasetSlug");
+      const plannerMode = document.getElementById("plannerMode");
+      const autoWordpressScreenshot = document.getElementById("autoWordpressScreenshot");
+      const exportButton = document.getElementById("exportButton");
+      const closeButton = document.getElementById("closeButton");
+      const selectionState = document.getElementById("selectionState");
+      const status = document.getElementById("status");
+      const result = document.getElementById("result");
+      const warningPanel = document.getElementById("warningPanel");
+      const warningToggle = document.getElementById("warningToggle");
+      const warningCopy = document.getElementById("warningCopy");
+      const warningDownload = document.getElementById("warningDownload");
+      const warningList = document.getElementById("warningList");
+      const diagSummary = document.getElementById("diagSummary");
+      const recommendationActions = document.getElementById("recommendationActions");
+      const applyRecommendation = document.getElementById("applyRecommendation");
+      let currentWarnings = [];
+      let latestDiagnostics = null;
+      let latestRecommendation = null;
+      let recommendationApplied = false;
+
+      function syncWordPressKitOption() {
+        const on = publishToWordPress.checked;
+        applyKitTokens.disabled = !on;
+        applyKitTokensRow.classList.toggle("is-disabled", !on);
+        applyKitTokensHint.classList.toggle("is-disabled", !on);
+        if (!on) {
+          applyKitTokens.checked = false;
+        }
+      }
+
+      publishToWordPress.addEventListener("change", syncWordPressKitOption);
+      syncWordPressKitOption();
+
+      exportButton.onclick = () => {
+        setStatus("Exporting selection…", "");
+        const importRunId = "run_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
+        parent.postMessage(
+          {
+            pluginMessage: {
+              type: "plugin:export-selection",
+              payload: {
+                backendUrl: backendUrl.value.trim(),
+                exportProfile: "full",
+                diagnosticsMode: "full",
+                saveDataset: saveDataset.checked,
+                datasetSlug: datasetSlug.value.trim(),
+                plannerMode: plannerMode.value,
+                autoWordpressScreenshot: autoWordpressScreenshot.checked,
+                wordpress: {
+                  enabled: publishToWordPress.checked,
+                  siteUrl: wordpressUrl.value.trim(),
+                  username: wordpressUsername.value.trim(),
+                  applicationPassword: wordpressPassword.value.trim(),
+                  pageTitle: pageTitle.value.trim() || "Figma Export",
+                  applyKitTokens: applyKitTokens.checked,
+                  projectSlug: projectSlug.value.trim() || "default",
+                  designSlug: designSlug.value.trim() || "",
+                  pageSlug: pageSlugEl.value.trim() || "",
+                  exportType: exportType.value,
+                  headerFooterMode: headerFooterMode.value,
+                  applyTemplatesGlobally: applyTemplatesGlobally.checked,
+                  globalScope: globalScope.value,
+                  importRunId: importRunId,
+                },
+              },
+            },
+          },
+          "*"
+        );
+      };
+
+      closeButton.onclick = () => {
+        parent.postMessage({ pluginMessage: { type: "plugin:close" } }, "*");
+      };
+
+      window.onmessage = (event) => {
+        const message = event.data.pluginMessage;
+
+        if (message.type === "plugin:selection-state") {
+          const { count, canExport } = message.payload;
+          selectionState.textContent = canExport
+            ? `${count} layer(s) selected`
+            : "Select at least one frame, group, component, or instance";
+          exportButton.disabled = !canExport;
+        }
+
+        if (message.type === "plugin:export-success") {
+          result.textContent = JSON.stringify(message.payload, null, 2);
+          latestDiagnostics = message.payload?.diagnostics || null;
+          recommendationApplied = false;
+          setDiagnosticsSummary(message.payload);
+          const warnings = Array.isArray(message.payload?.diagnostics?.warnings)
+            ? message.payload.diagnostics.warnings.filter(Boolean)
+            : [];
+          setWarnings(warnings);
+          if (warnings.length > 0) {
+            setStatus(`Export completed with ${warnings.length} warning(s)`, "warning");
+          } else {
+            setStatus("Export completed", "success");
+          }
+        }
+
+        if (message.type === "plugin:export-error") {
+          latestDiagnostics = null;
+          latestRecommendation = null;
+          recommendationApplied = false;
+          setWarnings([]);
+          setDiagnosticsSummary(null);
+          setStatus(message.payload.message, "error");
+        }
+      };
+
+      function setStatus(text, variant) {
+        status.textContent = text;
+        status.className = variant ? `status ${variant}` : "status";
+      }
+
+      function setWarnings(warnings) {
+        currentWarnings = warnings;
+        warningList.innerHTML = "";
+
+        if (!warnings || warnings.length === 0) {
+          warningPanel.hidden = true;
+          warningList.hidden = true;
+          warningToggle.textContent = "View warning details";
+          return;
+        }
+
+        warningPanel.hidden = false;
+        warningList.hidden = true;
+        warningToggle.textContent = `View warning details (${warnings.length})`;
+
+        warnings.forEach((warning) => {
+          const item = document.createElement("li");
+          item.textContent = String(warning);
+          warningList.appendChild(item);
+        });
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function profileLabel(profile) {
+        if (profile === "full") {
+          return "Full fidelity";
+        }
+        if (profile === "fast") {
+          return "Fast export";
+        }
+        if (profile === "custom") {
+          return "Custom";
+        }
+        return profile;
+      }
+
+      function diagnosticsLabel(mode) {
+        return mode === "compact" ? "Compact details" : "Full details";
+      }
+
+      function impactPillHtml(costBand) {
+        const band = String(costBand || "").toLowerCase();
+        if (band !== "low" && band !== "medium" && band !== "high") {
+          return "";
+        }
+        const label = band === "high" ? "High impact" : band === "medium" ? "Moderate impact" : "Low impact";
+        return ` · <span class="impact-pill impact-${band}" title="Rough guide for export size and processing time">${label}</span>`;
+      }
+
+      function exportReadinessSummaryHtml(diagnosticsMeta, sourcePayload) {
+        const er = diagnosticsMeta && diagnosticsMeta.exportReadiness;
+        if (er) {
+          const blockers = Array.isArray(er.errors) ? er.errors : [];
+          const warns = Array.isArray(er.warnings) ? er.warnings : [];
+          if (blockers.length === 0 && warns.length === 0 && er.ok) {
+            return {
+              html:
+                ' · <span class="confidence-pill confidence-high" title="Full export + screenshot OK for visual QA">Export ready</span>',
+              hasBlockers: false,
+            };
+          }
+          const cls = blockers.length > 0 ? "confidence-low" : "confidence-medium";
+          const label =
+            blockers.length > 0
+              ? `Export blocked (${blockers.length})`
+              : `Export warnings (${warns.length})`;
+          const title = escapeHtml([...blockers, ...warns].join(" · "));
+          return {
+            html: ` · <span class="confidence-pill ${cls}" title="${title}">${escapeHtml(label)}</span>`,
+            hasBlockers: blockers.length > 0,
+          };
+        }
+        const profile = String(sourcePayload?.exportProfile || "unknown");
+        const shotLen = sourcePayload?.figmaScreenshot?.base64
+          ? String(sourcePayload.figmaScreenshot.base64).length
+          : 0;
+        if (profile === "fast") {
+          return {
+            html:
+              ' · <span class="confidence-pill confidence-low" title="Turn off Fast mode for 80%+ fidelity">Fast export — not acceptance-ready</span>',
+            hasBlockers: true,
+          };
+        }
+        if (profile === "full" && shotLen < 500) {
+          return {
+            html:
+              ' · <span class="confidence-pill confidence-medium" title="Re-export selection; frame PNG missing or tiny">No frame screenshot — add WP capture for QA</span>',
+            hasBlockers: false,
+          };
+        }
+        return { html: "", hasBlockers: false };
+      }
+
+      function designMessinessSummaryHtml(messiness) {
+        if (!messiness || typeof messiness !== "object") {
+          return { html: "", needsHybrid: false };
+        }
+        const max = Number(messiness.maxMessinessScore || 0);
+        const rec = String(messiness.recommendation || "");
+        const high = Number(messiness.highMessyRegionCount || 0);
+        const medium = Number(messiness.mediumMessyRegionCount || 0);
+        if (!rec && max === 0) {
+          return { html: "", needsHybrid: false };
+        }
+        const needsHybrid = rec === "hybrid_or_perfect_match" || rec === "hybrid_default" || high >= 1;
+        let label = "Layout messiness: low";
+        let cls = "confidence-high";
+        if (rec === "hybrid_or_perfect_match" || high >= 2) {
+          label = "Messy file — use Hybrid or Perfect match";
+          cls = "confidence-low";
+        } else if (rec === "hybrid_default" || high >= 1 || medium >= 2) {
+          label = "Varied layout — Hybrid recommended";
+          cls = "confidence-medium";
+        }
+        const html =
+          ` · <span class="confidence-pill ${cls}" title="Client-agnostic score from raw Figma layout (not layer names). max=${max.toFixed(2)}">` +
+          `${escapeHtml(label)}</span>`;
+        return { html, needsHybrid };
+      }
+
+      function confidenceSummaryHtml(confidence) {
+        if (!confidence || typeof confidence !== "object") {
+          return { html: "", hasLowRoots: false };
+        }
+        const bands = confidence.bandCounts || {};
+        const high = Number(bands.high || 0);
+        const medium = Number(bands.medium || 0);
+        const low = Number(bands.low || 0);
+        const lowRoots = Number(confidence.lowConfidenceRootCount || 0);
+        if (high + medium + low === 0) {
+          return { html: "", hasLowRoots: false };
+        }
+        let html =
+          " · Layout confidence: " +
+          `<span class="confidence-pill confidence-high" title="Subtrees likely to match Figma flex layout">${high} high</span> ` +
+          `<span class="confidence-pill confidence-medium" title="Review spacing on complex breakpoints">${medium} med</span> ` +
+          `<span class="confidence-pill confidence-low" title="May need manual layout in Elementor">${low} low</span>`;
+        if (lowRoots > 0) {
+          html += ` · <strong>${lowRoots} top-level section(s) need manual review</strong>`;
+        }
+        const rasterRoots = Number(confidence.rasterSliceCandidateRootCount || 0);
+        if (rasterRoots > 0) {
+          html += ` · <strong>${rasterRoots} section(s) suggest raster export</strong>`;
+        }
+        return { html, hasLowRoots: lowRoots > 0 };
+      }
+
+      function designTokensSummaryHtml(tokens) {
+        if (!tokens || typeof tokens !== "object") {
+          return "";
+        }
+        const colors = Number(tokens.colorCount != null ? tokens.colorCount : tokens.colors?.length || 0);
+        const typo = Number(
+          tokens.typographyCount != null ? tokens.typographyCount : tokens.typography?.length || 0,
+        );
+        if (colors + typo === 0) {
+          return "";
+        }
+        return (
+          ` · <strong>Tokens:</strong> ${colors} color(s), ${typo} type style(s)` +
+          " (CSS variables on the published page)"
+        );
+      }
+
+      function rubricSummaryHtml(rubric) {
+        if (!rubric || typeof rubric !== "object") {
+          return "";
+        }
+        const score = Number(rubric.score || 0);
+        const max = Number(rubric.maxScore || 0);
+        if (!max) {
+          return "";
+        }
+        const ok = rubric.pass === true;
+        const cls = ok ? "confidence-high" : "confidence-low";
+        const label = ok ? "Rubric pass" : "Rubric review";
+        return ` · <span class="confidence-pill ${cls}" title="Automated structural checks (see docs/RUBRIC_V1.md)">${label} ${score}/${max}</span>`;
+      }
+
+      function responsiveSummaryHtml(responsive) {
+        if (!responsive || responsive.mode !== "multi_frame_v1") {
+          return "";
+        }
+        const primary = escapeHtml(String(responsive.primaryBreakpoint || "desktop"));
+        const omitted = Array.isArray(responsive.omittedBreakpoints)
+          ? responsive.omittedBreakpoints.map((b) => escapeHtml(String(b))).join(", ")
+          : "";
+        if (!omitted) {
+          return "";
+        }
+        const merged = Number(responsive.mergedResponsiveContainerCount || 0);
+        const mergeNote =
+          merged > 0
+            ? `; <strong>${merged}</strong> container(s) got tablet/mobile flex from siblings`
+            : "";
+        return (
+          ` · <strong>Responsive:</strong> <em>${primary}</em> drives layout` +
+          ` (also exported: ${omitted}${mergeNote})`
+        );
+      }
+
+      function setDiagnosticsSummary(payload) {
+        if (!payload || typeof payload !== "object") {
+          diagSummary.hidden = true;
+          diagSummary.textContent = "";
+          diagSummary.className = "diag-summary";
+          diagSummary.innerHTML = "";
+          recommendationActions.hidden = true;
+          latestRecommendation = null;
+          recommendationApplied = false;
+          return;
+        }
+
+        const source = payload.source || {};
+        const diagnostics = payload.diagnostics || {};
+        const capabilityInfo = diagnostics.capabilities || {};
+        const assetInfo = diagnostics.assets || {};
+        const richTextInfo = diagnostics.richText || {};
+        const confidenceInfo = diagnostics.confidence || payload.elementorDocument?.figmaImport?.confidence || {};
+        const responsiveInfo = diagnostics.responsive || payload.elementorDocument?.figmaImport?.responsive || {};
+        const tokensInfo = diagnostics.designTokens || payload.elementorDocument?.figmaImport?.designTokens || {};
+        const rubricInfo = diagnostics.rubric || {};
+        const diagnosticsMeta = diagnostics.meta || {};
+        const messinessInfo = diagnosticsMeta.designMessiness || {};
+        const exportReadinessInfo = exportReadinessSummaryHtml(diagnosticsMeta, {
+          exportProfile: source.exportProfile || capabilityInfo.exportProfile,
+          figmaScreenshot: source.hasFigmaScreenshot ? { base64: "present" } : undefined,
+        });
+        const datasetInfo = payload.dataset || null;
+        const qualityInfo = diagnostics.qualityScore || payload.qualityScore || null;
+        const acceptanceReport = diagnostics.acceptanceReport || payload.acceptanceReport || null;
+
+        const contractVersion = source.contractVersion || capabilityInfo.contractVersion || "1.0";
+        const capabilityCount = Array.isArray(source.capabilities) ? source.capabilities.length : 0;
+        const exportProfile = String(capabilityInfo.exportProfile || "unknown");
+        const reducedFidelityAreas = Array.isArray(capabilityInfo.reducedFidelityAreas)
+          ? capabilityInfo.reducedFidelityAreas
+          : [];
+        const diagnosticsMode = String(diagnosticsMeta.mode || "full");
+        const recommendation = diagnosticsMeta.recommendation || {};
+        const recommendedExportProfile = recommendation.exportProfile ? String(recommendation.exportProfile) : null;
+        const recommendedDiagnosticsMode = recommendation.diagnosticsMode ? String(recommendation.diagnosticsMode) : null;
+        const estimatedCost = recommendation.estimatedCost ? String(recommendation.estimatedCost).toLowerCase() : null;
+        latestRecommendation = {
+          exportProfile: recommendedExportProfile,
+          diagnosticsMode: recommendedDiagnosticsMode,
+        };
+        const unresolvedAssets = Number(assetInfo.unresolvedRefCount || 0);
+        const truncatedTextNodes = Number(richTextInfo.truncatedNodeCount || 0);
+
+        diagSummary.hidden = false;
+        const confidenceBlock = confidenceSummaryHtml(confidenceInfo);
+        const messinessBlock = designMessinessSummaryHtml(messinessInfo);
+        let impactClass =
+          estimatedCost === "high"
+            ? "diag-summary--impact-high"
+            : estimatedCost === "medium"
+              ? "diag-summary--impact-medium"
+              : estimatedCost === "low"
+                ? "diag-summary--impact-low"
+                : "";
+        if (confidenceBlock.hasLowRoots || messinessBlock.needsHybrid || exportReadinessInfo.hasBlockers) {
+          impactClass = "diag-summary--confidence-low";
+        }
+        diagSummary.className = impactClass ? `diag-summary ${impactClass}` : "diag-summary";
+
+        const profileDisplay = profileLabel(exportProfile);
+        const diagDisplay = diagnosticsLabel(diagnosticsMode);
+        let line =
+          `Contract ${escapeHtml(contractVersion)} · Profile ${escapeHtml(profileDisplay)} · ` +
+          `${capabilityCount} capabilities · Diagnostics ${escapeHtml(diagDisplay)} · ` +
+          `${unresolvedAssets} unresolved assets · ${truncatedTextNodes} truncated text nodes`;
+        if (reducedFidelityAreas.length > 0) {
+          line += ` · Reduced fidelity: ${escapeHtml(reducedFidelityAreas.join(", "))}`;
+        }
+        if (recommendedExportProfile || recommendedDiagnosticsMode) {
+          const recProfile = profileLabel(recommendedExportProfile || exportProfile);
+          const recDiag = diagnosticsLabel(recommendedDiagnosticsMode || diagnosticsMode);
+          line += ` · Recommended: ${escapeHtml(recProfile)} · ${escapeHtml(recDiag)}`;
+        }
+
+        let qaLine = "";
+        if (qualityInfo && typeof qualityInfo.visualScore === "number") {
+          const passed = qualityInfo.passedThreshold === true;
+          const trustworthy = qualityInfo.trustworthyVisualScore !== false;
+          const cls = passed && trustworthy ? "confidence-high" : "confidence-low";
+          const trustNote = trustworthy ? "" : " (placeholder screenshots)";
+          qaLine =
+            ` · <span class="confidence-pill ${cls}" title="Figma vs WordPress screenshot compare">` +
+            `Visual QA ${qualityInfo.visualScore.toFixed(2)}${trustNote}</span>`;
+        } else if (acceptanceReport && acceptanceReport.readyForClientAcceptance === false) {
+          qaLine =
+            ` · <span class="confidence-pill confidence-low" title="${escapeHtml((acceptanceReport.blockers || []).join(" · "))}">Acceptance pending</span>`;
+        } else if (datasetInfo && datasetInfo.slug) {
+          qaLine =
+            ` · Dataset <code>${escapeHtml(String(datasetInfo.slug))}</code>` +
+            (datasetInfo.hasWordpressScreenshot
+              ? ""
+              : " — add <code>wordpress-screenshot.png</code> for QA");
+        }
+
+        diagSummary.innerHTML =
+          line +
+          confidenceBlock.html +
+          messinessBlock.html +
+          exportReadinessInfo.html +
+          responsiveSummaryHtml(responsiveInfo) +
+          designTokensSummaryHtml(tokensInfo) +
+          rubricSummaryHtml(rubricInfo) +
+          qaLine +
+          impactPillHtml(estimatedCost);
+
+        updateRecommendationActionsVisibility();
+      }
+
+      function updateRecommendationActionsVisibility() {
+        // Apply-recommended-mode UI is retired with the Fast/Compact toggles.
+        recommendationActions.hidden = true;
+      }
+
+      warningToggle.onclick = () => {
+        if (currentWarnings.length === 0) {
+          return;
+        }
+        const show = warningList.hidden;
+        warningList.hidden = !show;
+        warningToggle.textContent = show
+          ? "Hide warning details"
+          : `View warning details (${currentWarnings.length})`;
+      };
+
+      warningCopy.onclick = async () => {
+        if (currentWarnings.length === 0) {
+          return;
+        }
+
+        const content = currentWarnings.map((warning, index) => `${index + 1}. ${warning}`).join("\n");
+        try {
+          await navigator.clipboard.writeText(content);
+          setStatus("Warnings copied to clipboard", "warning");
+        } catch (error) {
+          setStatus("Could not copy warnings. Please copy manually from details.", "error");
+        }
+      };
+
+      warningDownload.onclick = () => {
+        if (!latestDiagnostics) {
+          setStatus("No diagnostics available to download yet.", "error");
+          return;
+        }
+
+        try {
+          const content = JSON.stringify(latestDiagnostics, null, 2);
+          const blob = new Blob([content], { type: "application/json" });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = `figma-elementor-diagnostics-${Date.now()}.json`;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+          setStatus("Diagnostics JSON downloaded", "warning");
+        } catch (error) {
+          setStatus("Could not download diagnostics JSON.", "error");
+        }
+      };
+
+      applyRecommendation.onclick = () => {
+        // No-op: Fast/Compact mode toggles were removed; exports are always full fidelity.
+        recommendationActions.hidden = true;
+      }
+    </script>
+  </body>
+</html>

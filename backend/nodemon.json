@@ -1,0 +1,5 @@
+{
+  "watch": ["server.js", "src"],
+  "ignore": ["dataset/**", "exports/**", "logs/**", "tests/**", "node_modules/**"],
+  "ext": "js,cjs,mjs"
+}

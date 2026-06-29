@@ -1,0 +1,133 @@
+{
+  "exportedAt": "2026-05-19T00:00:00.000Z",
+  "contractVersion": "2.0",
+  "capabilities": [
+    "raw-geometry",
+    "raw-layout",
+    "raw-appearance",
+    "raw-paint-effects-v1",
+    "asset-registry-v1"
+  ],
+  "selection": [
+    {
+      "id": "frame-427",
+      "name": "Frame 427",
+      "figmaType": "FRAME",
+      "type": "section",
+      "role": "group",
+      "layout": "none",
+      "bounds": { "x": 0, "y": 0, "width": 1100, "height": 620 },
+      "styles": { "width": 1100, "height": 620 },
+      "semantic": {
+        "confidence": 0.42,
+        "role": "group",
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "raw": {
+        "layout": { "layoutMode": "NONE", "visible": true },
+        "paint": {
+          "fills": [{ "type": "SOLID", "visible": true, "color": "#f4f4f4ff" }],
+          "effects": []
+        }
+      },
+      "children": [
+        {
+          "id": "grp-12",
+          "name": "Group 12",
+          "figmaType": "GROUP",
+          "type": "group",
+          "role": "group",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 48, "width": 480, "height": 220 },
+          "styles": { "width": 480, "height": 220 },
+          "semantic": {
+            "confidence": 0.38,
+            "role": "group",
+            "inferredFrom": ["fixture"]
+          },
+          "raw": { "layout": { "layoutPositioning": "ABSOLUTE", "visible": true } },
+          "children": [
+            {
+              "id": "txt-a7f",
+              "name": "Text",
+              "figmaType": "TEXT",
+              "type": "text",
+              "role": "text",
+              "layout": "none",
+              "text": "Client headline without hero naming",
+              "bounds": { "x": 0, "y": 0, "width": 420, "height": 48 },
+              "styles": { "fontSize": 36, "fontWeight": 700, "textColor": "#222222ff" },
+              "semantic": { "confidence": 0.88, "role": "text", "inferredFrom": ["fixture"] },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "rect-9c2",
+          "name": "Rectangle 9",
+          "figmaType": "RECTANGLE",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 560, "y": 60, "width": 460, "height": 300 },
+          "styles": { "width": 460, "height": 300 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "confidence": 0.55,
+            "role": "image",
+            "hasImageFill": true,
+            "inferredFrom": ["fixture"]
+          },
+          "raw": {
+            "layout": { "layoutPositioning": "ABSOLUTE", "visible": true },
+            "paint": {
+              "fills": [{ "type": "GRADIENT_LINEAR", "visible": true }],
+              "effects": [{ "type": "DROP_SHADOW", "visible": true }]
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "btn-x1",
+          "name": "Primary",
+          "figmaType": "FRAME",
+          "type": "button",
+          "role": "button",
+          "layout": "none",
+          "text": "Contact",
+          "bounds": { "x": 40, "y": 320, "width": 160, "height": 48 },
+          "styles": {
+            "width": 160,
+            "height": 48,
+            "fontSize": 16,
+            "fontWeight": 600,
+            "backgroundColor": "#bc5a45ff",
+            "borderRadius": 8
+          },
+          "semantic": { "confidence": 0.72, "role": "button", "inferredFrom": ["fixture"] },
+          "raw": { "layout": { "layoutPositioning": "ABSOLUTE", "visible": true } },
+          "children": []
+        },
+        {
+          "id": "vec-star",
+          "name": "Vector",
+          "figmaType": "VECTOR",
+          "type": "icon",
+          "role": "icon",
+          "layout": "none",
+          "bounds": { "x": 900, "y": 400, "width": 120, "height": 120 },
+          "styles": { "width": 120, "height": 120 },
+          "semantic": { "confidence": 0.5, "role": "icon", "inferredFrom": ["fixture"] },
+          "raw": { "layout": { "layoutPositioning": "ABSOLUTE", "visible": true } },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "stacked-page-root",
+      "name": "Page sections",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 2000
+      },
+      "styles": {
+        "width": 1200,
+        "height": 2000,
+        "itemSpacing": 48,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": [
+          "fixture"
+        ]
+      },
+      "children": [
+        {
+          "id": "sec-hero",
+          "name": "Hero section",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1200,
+            "height": 520
+          },
+          "styles": {
+            "width": 1200,
+            "height": 520
+          },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": [
+            {
+              "id": "hero-title",
+              "name": "Title",
+              "type": "heading",
+              "role": "heading",
+              "text": "Welcome",
+              "layout": "none",
+              "bounds": {
+                "x": 40,
+                "y": 40,
+                "width": 800,
+                "height": 56
+              },
+              "styles": {
+                "fontSize": 48,
+                "fontWeight": 700
+              },
+              "semantic": {
+                "role": "heading",
+                "confidence": 0.9,
+                "inferredFrom": [
+                  "fixture"
+                ]
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "sec-features",
+          "name": "Features section",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 0,
+            "y": 568,
+            "width": 1200,
+            "height": 640
+          },
+          "styles": {
+            "width": 1200,
+            "height": 640
+          },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "sec-footer",
+          "name": "Footer section",
+          "type": "section",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": {
+            "x": 0,
+            "y": 1256,
+            "width": 1200,
+            "height": 320
+          },
+          "styles": {
+            "width": 1200,
+            "height": 320
+          },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.9,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": [
+              "fixture"
+            ]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": {
+    "enabled": false,
+    "pageTitle": "Fixture"
+  },
+  "figmaScreenshot": {
+    "format": "png",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "sourceItemCount": 1,
+  "rootFlexDirection": "column",
+  "rootJustifyContent": "flex-start",
+  "rootAlignItems": "flex-start",
+  "childWidgetTypes": ["heading", "text-editor"],
+  "childAlignments": ["left", "left"],
+  "diagnosticNodeCount": 3,
+  "diagnosticMaxDepth": 2
+}

@@ -1,0 +1,26 @@
+{
+  "sourceItemCount": 1,
+  "documentNodeCount": 4,
+  "documentMaxDepth": 2,
+  "responsiveMode": "single",
+  "rootPatternKind": "repeated_cards_row",
+  "rootRecipe": "[object Object]",
+  "supportedV1": true,
+  "widgetTypes": {},
+  "containerCount": 4,
+  "hideMobileCount": 0,
+  "hideDesktopCount": 0,
+  "flexDirectionMobileColumnCount": 1,
+  "warningCount": 5,
+  "plannerMode": "hybrid",
+  "planSectionCount": 1,
+  "planEditableCount": 4,
+  "planHybridCount": 0,
+  "planPngFallbackCount": 0,
+  "planManualReviewCount": 3,
+  "confidenceBandCounts": {
+    "high": 4,
+    "medium": 3,
+    "low": 0
+  }
+}

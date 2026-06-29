@@ -1,0 +1,57 @@
+{
+  "exportedAt": "2026-04-28T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "root-1",
+      "name": "Section Title",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 90 },
+      "styles": {
+        "width": 1200,
+        "height": 90,
+        "padding": { "top": 10, "right": 10, "bottom": 10, "left": 10 },
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "CENTER",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "semantic": {
+        "confidence": 0.95,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "text-1",
+          "name": "Solutions Overview",
+          "type": "heading",
+          "role": "heading",
+          "text": "Solutions Overview",
+          "layout": "none",
+          "bounds": { "x": 360, "y": 20, "width": 480, "height": 50 },
+          "styles": {
+            "fontSize": 48,
+            "fontWeight": 700,
+            "textAlign": "CENTER",
+            "textColor": "#111111ff"
+          },
+          "semantic": {
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": {
+    "enabled": false,
+    "pageTitle": "Fixture"
+  }
+}

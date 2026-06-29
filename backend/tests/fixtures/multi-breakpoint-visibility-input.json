@@ -1,0 +1,142 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "contractVersion": "2.0",
+  "capabilities": ["responsive-frames-v1"],
+  "selection": [
+    {
+      "id": "desktop-root",
+      "name": "Desktop",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "desktop",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 500 },
+      "styles": { "width": 1200, "height": 500 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "content-col",
+          "name": "Content",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 1200, "height": 500 },
+          "styles": { "width": 1200, "height": 500, "itemSpacing": 24 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "hero-block",
+              "name": "Hero",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 0, "width": 1200, "height": 200 },
+              "styles": { "width": 1200, "height": 200 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "hero-title",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Welcome",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 400, "height": 48 },
+                  "styles": { "fontSize": 32 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "desktop-promo",
+              "name": "Desktop Promo",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 240, "width": 1200, "height": 120 },
+              "styles": { "width": 1200, "height": 120 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "promo-title",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Desktop only offer",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 500, "height": 40 },
+                  "styles": { "fontSize": 24 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-root",
+      "name": "Mobile",
+      "type": "frame",
+      "role": "section",
+      "layout": "vertical",
+      "breakpoint": "mobile",
+      "bounds": { "x": 0, "y": 0, "width": 375, "height": 700 },
+      "styles": { "width": 375, "height": 700 },
+      "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+      "children": [
+        {
+          "id": "m-content-col",
+          "name": "Content",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 0, "y": 0, "width": 375, "height": 700 },
+          "styles": { "width": 375, "height": 700, "itemSpacing": 16 },
+          "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": [
+            {
+              "id": "m-hero-block",
+              "name": "Hero",
+              "type": "frame",
+              "role": "section",
+              "layout": "vertical",
+              "bounds": { "x": 0, "y": 0, "width": 375, "height": 160 },
+              "styles": { "width": 375, "height": 160 },
+              "semantic": { "role": "section", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": [
+                {
+                  "id": "m-hero-title",
+                  "name": "Title",
+                  "type": "heading",
+                  "role": "heading",
+                  "text": "Welcome",
+                  "layout": "none",
+                  "bounds": { "x": 0, "y": 0, "width": 300, "height": 40 },
+                  "styles": { "fontSize": 24 },
+                  "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "mobile-cta",
+              "name": "Mobile CTA",
+              "type": "heading",
+              "role": "heading",
+              "text": "Get the app",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 200, "width": 343, "height": 48 },
+              "styles": { "fontSize": 20 },
+              "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

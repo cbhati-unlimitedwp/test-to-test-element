@@ -1,0 +1,29 @@
+{
+  "sourceItemCount": 1,
+  "documentNodeCount": 5,
+  "documentMaxDepth": 3,
+  "responsiveMode": "single",
+  "rootPatternKind": "media_text_split",
+  "rootRecipe": "[object Object]",
+  "supportedV1": true,
+  "widgetTypes": {
+    "heading": 1,
+    "text-editor": 1
+  },
+  "containerCount": 3,
+  "hideMobileCount": 0,
+  "hideDesktopCount": 0,
+  "flexDirectionMobileColumnCount": 1,
+  "warningCount": 4,
+  "plannerMode": "hybrid",
+  "planSectionCount": 1,
+  "planEditableCount": 2,
+  "planHybridCount": 0,
+  "planPngFallbackCount": 0,
+  "planManualReviewCount": 0,
+  "confidenceBandCounts": {
+    "high": 2,
+    "medium": 3,
+    "low": 0
+  }
+}

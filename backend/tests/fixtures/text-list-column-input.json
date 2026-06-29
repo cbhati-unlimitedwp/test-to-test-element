@@ -1,0 +1,78 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "text-list-root",
+      "name": "Feature list",
+      "type": "section",
+      "role": "section",
+      "layout": "vertical",
+      "bounds": { "x": 0, "y": 0, "width": 700, "height": 560 },
+      "styles": {
+        "width": 700,
+        "height": 560,
+        "itemSpacing": 20,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "tl-h1",
+          "name": "Title A",
+          "type": "heading",
+          "role": "heading",
+          "text": "Fast export",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 40, "width": 520, "height": 48 },
+          "styles": { "fontSize": 36, "fontWeight": 700 },
+          "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": []
+        },
+        {
+          "id": "tl-p1",
+          "name": "Body A",
+          "type": "text",
+          "role": "text",
+          "text": "Structured payloads and diagnostics.",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 132, "width": 520, "height": 64 },
+          "styles": { "fontSize": 18 },
+          "semantic": { "role": "text", "confidence": 0.88, "inferredFrom": ["fixture"] },
+          "children": []
+        },
+        {
+          "id": "tl-p2",
+          "name": "Body B",
+          "type": "text",
+          "role": "text",
+          "text": "Golden tests keep layout stable.",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 224, "width": 520, "height": 64 },
+          "styles": { "fontSize": 18 },
+          "semantic": { "role": "text", "confidence": 0.88, "inferredFrom": ["fixture"] },
+          "children": []
+        },
+        {
+          "id": "tl-h2",
+          "name": "Title B",
+          "type": "heading",
+          "role": "heading",
+          "text": "Own the stack",
+          "layout": "none",
+          "bounds": { "x": 40, "y": 316, "width": 520, "height": 48 },
+          "styles": { "fontSize": 36, "fontWeight": 700 },
+          "semantic": { "role": "heading", "confidence": 0.9, "inferredFrom": ["fixture"] },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}

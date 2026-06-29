@@ -1,0 +1,103 @@
+{
+  "exportedAt": "2026-05-11T00:00:00.000Z",
+  "selection": [
+    {
+      "id": "hero-split-root",
+      "name": "Hero split",
+      "type": "section",
+      "role": "section",
+      "layout": "horizontal",
+      "bounds": { "x": 0, "y": 0, "width": 1200, "height": 480 },
+      "styles": {
+        "width": 1200,
+        "height": 480,
+        "itemSpacing": 48,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "semantic": {
+        "confidence": 0.9,
+        "isBackgroundImage": false,
+        "isDecorative": false,
+        "hasImageFill": false,
+        "inferredFrom": ["fixture"]
+      },
+      "children": [
+        {
+          "id": "hero-visual",
+          "name": "Hero photo",
+          "type": "image",
+          "role": "image",
+          "layout": "none",
+          "bounds": { "x": 0, "y": 0, "width": 560, "height": 480 },
+          "styles": { "width": 560, "height": 480 },
+          "image": {
+            "format": "png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          },
+          "semantic": {
+            "role": "image",
+            "confidence": 0.95,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": []
+        },
+        {
+          "id": "hero-copy-stack",
+          "name": "Copy",
+          "type": "frame",
+          "role": "section",
+          "layout": "vertical",
+          "bounds": { "x": 608, "y": 0, "width": 560, "height": 480 },
+          "styles": { "width": 560, "height": 480, "itemSpacing": 16 },
+          "semantic": {
+            "role": "section",
+            "confidence": 0.88,
+            "isBackgroundImage": false,
+            "isDecorative": false,
+            "hasImageFill": false,
+            "inferredFrom": ["fixture"]
+          },
+          "children": [
+            {
+              "id": "hero-headline",
+              "name": "Headline",
+              "type": "heading",
+              "role": "heading",
+              "text": "Ship faster",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 0, "width": 520, "height": 56 },
+              "styles": { "fontSize": 48, "fontWeight": 700, "textColor": "#111111ff" },
+              "semantic": {
+                "role": "heading",
+                "confidence": 0.92,
+                "inferredFrom": ["fixture"]
+              },
+              "children": []
+            },
+            {
+              "id": "hero-body",
+              "name": "Subcopy",
+              "type": "text",
+              "role": "text",
+              "text": "From Figma to Elementor with owned rules and tests.",
+              "layout": "none",
+              "bounds": { "x": 0, "y": 72, "width": 520, "height": 80 },
+              "styles": { "fontSize": 18, "fontWeight": 400, "textColor": "#444444ff" },
+              "semantic": {
+                "role": "text",
+                "confidence": 0.9,
+                "inferredFrom": ["fixture"]
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "wordpress": { "enabled": false, "pageTitle": "Fixture" }
+}
